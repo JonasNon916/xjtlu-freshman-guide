@@ -1,0 +1,489 @@
+{
+  "entities": [
+    {
+      "id": "ebridge",
+      "category": "system",
+      "title": "e-Bridge",
+      "code": "e-Bridge",
+      "subtitle": "教务系统 · Academic Portal",
+      "summary": "查个人课表、选课记录、考试安排和教务通知，先登录 e-Bridge。",
+      "aliases": [
+        "教务系统",
+        "教务",
+        "EB",
+        "eBridge",
+        "学生系统",
+        "课表入口"
+      ],
+      "steps": [
+        "使用学校账号登录 e-Bridge。",
+        "查课表时打开 Timetable，并切到正确的周次。",
+        "核对课程代码、上课时间和完整教室号。"
+      ],
+      "done": "能看到正确学期的个人课表或选课记录。",
+      "help": "找不到对应课程或考试时，请核对学年，再从学校在校学生页进入教务服务求助。",
+      "tags": [
+        "课表与考试",
+        "需校园账号"
+      ],
+      "official": true,
+      "source": {
+        "label": "打开 e-Bridge",
+        "url": "https://ebridge.xjtlu.edu.cn/"
+      },
+      "reference": {
+        "label": "西浦 e-Bridge 介绍",
+        "url": "https://www.xjtlu.edu.cn/en/it-services/e-bridge-eng"
+      }
+    },
+    {
+      "id": "lmo",
+      "category": "system",
+      "title": "Learning Mall Online",
+      "code": "LMO",
+      "subtitle": "学习超市 · Course Platform",
+      "summary": "用校园账号进入 Learning Mall Core，在对应课程查看资料和作业入口。",
+      "aliases": [
+        "学习超市",
+        "Learning Mall",
+        "Learning Mall Core",
+        "LMO",
+        "课程资料",
+        "My Courses"
+      ],
+      "steps": [
+        "登录 Learning Mall Core。",
+        "在 My Courses 中按课程代码找到课程。",
+        "打开老师指定的资料或作业入口。"
+      ],
+      "done": "课程页面显示正确课程，作业提交状态可查。",
+      "help": "课程未出现时，先在 e-Bridge 核对选课记录，再联系课程老师。",
+      "tags": [
+        "课程资料",
+        "需校园账号"
+      ],
+      "official": true,
+      "source": {
+        "label": "打开 Learning Mall Core",
+        "url": "https://core.xjtlu.edu.cn/"
+      },
+      "reference": {
+        "label": "西浦在校学生页",
+        "url": "https://www.xjtlu.edu.cn/zh/current-students"
+      }
+    },
+    {
+      "id": "student-email",
+      "category": "system",
+      "title": "学校邮箱",
+      "code": "Email",
+      "subtitle": "学生邮件 · Student Email",
+      "summary": "用学校邮箱收教务、课程和学校通知，联系老师时优先使用校园账号。",
+      "aliases": [
+        "校邮",
+        "西浦邮箱",
+        "学生邮箱",
+        "mail",
+        "邮件"
+      ],
+      "steps": [
+        "从学校学生页打开邮箱。",
+        "使用校园账号登录，查收件箱和垃圾邮件。"
+      ],
+      "help": "新账号无法登录时，先查申请邮箱中的激活邮件或联系学校 IT 支持。",
+      "tags": [
+        "校园账号",
+        "学校通知"
+      ],
+      "official": true,
+      "source": {
+        "label": "访问学校邮箱",
+        "url": "https://mail.xjtlu.edu.cn/"
+      },
+      "reference": {
+        "label": "西浦在校学生页",
+        "url": "https://www.xjtlu.edu.cn/zh/current-students"
+      }
+    },
+    {
+      "id": "student-services",
+      "category": "system",
+      "title": "学生一站式服务",
+      "code": "Service",
+      "subtitle": "学生服务 · One Stop Student Service",
+      "summary": "校园卡和一般学生服务可先咨询一站式，再按指引找对应办公室。",
+      "aliases": [
+        "学生一站式",
+        "一站式",
+        "一站式服务中心",
+        "one stop",
+        "student services"
+      ],
+      "steps": [
+        "打开学生事务办公室的服务介绍。",
+        "在一站式服务说明中核对对应校区的联系方式。"
+      ],
+      "help": "如果服务地点或时间不明确，先查看学校学生服务页的当期说明。",
+      "tags": [
+        "校园卡",
+        "学生服务"
+      ],
+      "official": true,
+      "source": {
+        "label": "查看学生事务办公室",
+        "url": "https://www.xjtlu.edu.cn/zh/professional-services/student-affairs-office"
+      }
+    }
+  ],
+  "posts": [
+    {
+      "id": "lmo-course-missing",
+      "kind": "question",
+      "title": "Learning Mall 里找不到 EAP 课程，先查哪里？",
+      "summary": "先对照 e-Bridge 的选课记录，确认课程代码，再到 Learning Mall Core 搜索。",
+      "body": "遇到的问题\n我能登录 Learning Mall Core，但课程列表没有看到 EAP。\n\n试过的办法\n刷新了 Dashboard，也退出重登过。\n\n想确认的事\n该先核对课表还是在学习超市里查课程代码？",
+      "board": "上课与学习",
+      "campus": "工业园区",
+      "nature": "操作说明",
+      "year": 2026,
+      "author": {
+        "id": "demo-student",
+        "label": "2026 级新生"
+      },
+      "date": "2026-12-06",
+      "verifiedAt": null,
+      "keywords": [
+        "EAP",
+        "LMO",
+        "学习超市",
+        "找不到课程",
+        "课程代码",
+        "Dashboard"
+      ],
+      "replies": [
+        {
+          "id": "lmo-accepted",
+          "text": "先在 e-Bridge 核对课程是否已出现在你的记录里，并记下课程代码。然后打开 Learning Mall Core 的 My Courses，用代码找对应课程；如果仍未显示，把课程代码和报错截图发给课程老师确认。",
+          "author": {
+            "id": "seed-peer-mentor",
+            "label": "学生志愿者"
+          },
+          "date": "2026-12-06",
+          "votes": 9
+        },
+        {
+          "id": "lmo-reply",
+          "text": "可以检查自己是否进到了 Learning Mall Core。我昨天从校内入口重新打开后，才确认之前进的是另一个页面。",
+          "author": {
+            "id": "seed-lmo-reader",
+            "label": "2026 级同学"
+          },
+          "date": "2026-12-06",
+          "votes": 2
+        }
+      ],
+      "bestReplyId": "lmo-accepted",
+      "votes": 16,
+      "entityIds": [
+        "lmo",
+        "coursework",
+        "ebridge"
+      ]
+    },
+    {
+      "id": "taicang-study-space",
+      "kind": "question",
+      "title": "太仓校区晚上哪里能安静自习？",
+      "summary": "想找下课后能自习的校内空间，有没有明确的开放时间或预约入口？",
+      "body": "遇到的问题\n周中下课后想在太仓校区自习，需要一个可以坐下来写作业的地方。\n\n试过的办法\n看过楼里的指示牌，还没找到晚间开放安排。\n\n想确认的事\n应去哪里核对当日开放时间，是否需要预约？",
+      "board": "校园生活",
+      "campus": "太仓",
+      "nature": "操作说明",
+      "year": 2026,
+      "author": {
+        "id": "seed-taicang-student",
+        "label": "太仓校区新生"
+      },
+      "date": "2026-12-05",
+      "verifiedAt": null,
+      "keywords": [
+        "太仓",
+        "晚自习",
+        "自习室",
+        "开放时间",
+        "占座",
+        "预约"
+      ],
+      "replies": [],
+      "bestReplyId": null,
+      "votes": 3,
+      "entityIds": [
+        "library",
+        "place-tc-lib"
+      ]
+    },
+    {
+      "id": "north-south-class-change",
+      "kind": "experience",
+      "title": "南北校区连着上课，我怎么给换楼留时间？",
+      "summary": "我提前用校园地图走了一遍，从上一间教室的门口算到下一间。",
+      "body": "我第一次排课只看了两节课的开始时间，发现教室分别在南北校区。后来在个人课表记下两处楼名和教室号，课前抽空走了一遍。\n\n到楼后还要算找入口、等电梯的时间。我通常会提前收好东西，从上一间教室门口算到下一间。\n\n这是我自己的经验。路线、出入口和步行时间，建议以你自己的实测为准。",
+      "board": "校园生活",
+      "campus": "工业园区",
+      "nature": "学生经验",
+      "year": 2026,
+      "author": {
+        "id": "seed-commuter",
+        "label": "园区在校学生"
+      },
+      "date": "2026-12-04",
+      "verifiedAt": null,
+      "keywords": [
+        "南北校区",
+        "北校区",
+        "南校区",
+        "赶课",
+        "走路",
+        "课表",
+        "教学楼"
+      ],
+      "replies": [
+        {
+          "id": "route-reply",
+          "text": "谢谢，我之前只算了从楼到楼，试走时才发现找教室还要额外花时间。",
+          "author": {
+            "id": "demo-student",
+            "label": "2026 级新生"
+          },
+          "date": "2026-12-05",
+          "votes": 2
+        }
+      ],
+      "bestReplyId": null,
+      "votes": 11,
+      "entityIds": [
+        "classroom",
+        "place-fb"
+      ]
+    },
+    {
+      "id": "2025-timetable-notes",
+      "kind": "experience",
+      "title": "2025 级留档：第一次查个人课表时记下的入口",
+      "summary": "旧版 e-Bridge 的课表入口笔记，页面名称与位置请按本学年通知核对。",
+      "body": "这是我在上一学年保存的操作笔记：登录后查找含 Timetable 的入口，再按教学周核对上课地点。\n\n记录仅供对照，系统界面和流程可能已变化。请优先阅读论坛里的当年速查和学校通知。",
+      "board": "上课与学习",
+      "campus": "通用",
+      "nature": "学生经验",
+      "year": 2025,
+      "author": {
+        "id": "seed-archive-student",
+        "label": "2025 级往届学生"
+      },
+      "date": "2025-09-15",
+      "verifiedAt": null,
+      "keywords": [
+        "课表",
+        "timetable",
+        "教务系统",
+        "个人课表"
+      ],
+      "replies": [],
+      "bestReplyId": null,
+      "votes": 6,
+      "entityIds": [
+        "timetable",
+        "ebridge"
+      ]
+    },
+    {
+      "id": "wiki-academic-writing-correction",
+      "kind": "correction",
+      "title": "词条纠错建议：在交作业指南里补上 AI 与引用提醒",
+      "summary": "建议把课程对 AI、查重与引用的要求指回课程任务说明，避免把个人做法写成规定。",
+      "body": "对应词条\n《作业在哪里交？》\n\n建议修改\n在核对文件格式之后，加一句“确认这门课对此作业的引用及 AI 使用要求”。\n\n理由\n不同课程和作业的要求可能不同，建议读者优先查看对应的任务说明。",
+      "board": "站务与纠错",
+      "campus": "通用",
+      "nature": "学生经验",
+      "year": 2026,
+      "author": {
+        "id": "seed-wiki-editor",
+        "label": "学生共建编辑组"
+      },
+      "date": "2026-12-03",
+      "verifiedAt": null,
+      "keywords": [
+        "AI",
+        "查重",
+        "引用",
+        "学术诚信",
+        "词条纠错",
+        "作业",
+        "引用格式"
+      ],
+      "replies": [],
+      "bestReplyId": null,
+      "votes": 2,
+      "entityIds": [
+        "coursework",
+        "lmo"
+      ]
+    },
+    {
+      "id": "campus-steps-before-class",
+      "kind": "experience",
+      "title": "开学第一周，我把找教室拆成了三步",
+      "summary": "先记楼栋缩写，再确认楼层和教室号。建议留一点找门牌的时间。",
+      "body": "我以前出门只记课名。后来改成记课程代码、教学楼缩写和完整教室号，第一周少走了不少回头路。\n\n配图是园区中心楼。实际教室以 e-Bridge 和门牌为准。",
+      "entityIds": [
+        "classroom",
+        "timetable",
+        "place-bb-cb"
+      ],
+      "author": {
+        "id": "seed-first-week",
+        "label": "园区在校生"
+      },
+      "date": "2026-12-07",
+      "votes": 18,
+      "media": "campus",
+      "board": "上课与学习",
+      "campus": "工业园区"
+    },
+    {
+      "id": "campus-wifi-signin-loop",
+      "kind": "warning",
+      "title": "校园网连上却打不开网页，先确认有没有完成认证",
+      "summary": "Wi-Fi 图标亮了也可能还在等待校园账号认证。按学校手册检查状态。",
+      "body": "设备显示已连接，但浏览器还是打不开网页。我按校园网词条的官方手册核对认证流程，确认自己停在登录这一步。\n\n如果是公寓网络，请向所在公寓核对接入方式。",
+      "entityIds": [
+        "wifi",
+        "account"
+      ],
+      "author": {
+        "id": "seed-campus-it",
+        "label": "2026 级同学"
+      },
+      "date": "2026-12-02",
+      "votes": 7,
+      "board": "校园生活",
+      "campus": "通用"
+    },
+    {
+      "id": "campus-card-first-day",
+      "kind": "question",
+      "title": "周末到校的话，校园卡去哪里领取？",
+      "summary": "报到通知里没有看懂领卡时间，想确认应由哪个校区的服务窗口答复。",
+      "body": "我收到的报到通知里有两份说明。想确认领卡地点和周末能否办理，应先看个人通知还是问一站式？",
+      "entityIds": [
+        "card",
+        "student-services"
+      ],
+      "author": {
+        "id": "seed-newcomer-weekend",
+        "label": "2026 级新生"
+      },
+      "date": "2026-12-01",
+      "votes": 2,
+      "board": "办事与求助",
+      "campus": "通用"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "review-ebridge-1",
+      "entityId": "ebridge",
+      "rating": 5,
+      "text": "先定位教学周再看教室号，换课后我会重新确认日期。",
+      "author": {
+        "id": "seed-academic-review",
+        "label": "2026 级新生"
+      },
+      "date": "2026-12-05",
+      "tags": [
+        "查课表方便",
+        "选课必用"
+      ],
+      "verdict": "recommend"
+    },
+    {
+      "id": "review-ebridge-2",
+      "entityId": "ebridge",
+      "rating": 4,
+      "text": "第一次进来时入口有点多，记住 Timetable 后再查快很多。",
+      "author": {
+        "id": "seed-reader-review",
+        "label": "大一同学"
+      },
+      "date": "2026-11-28",
+      "tags": [
+        "需要熟悉",
+        "界面含英文"
+      ],
+      "verdict": "avoid"
+    },
+    {
+      "id": "review-lmo-1",
+      "entityId": "lmo",
+      "rating": 5,
+      "text": "用课程代码搜比只搜英文课名更容易对上。",
+      "author": {
+        "id": "seed-learning-review",
+        "label": "学习互助组"
+      },
+      "date": "2026-12-03",
+      "tags": [
+        "查资料方便",
+        "界面含英文"
+      ],
+      "verdict": "recommend"
+    },
+    {
+      "id": "review-lmo-2",
+      "entityId": "lmo",
+      "rating": 4,
+      "text": "交完作业我会重新打开状态页，确认文件确实上传了。",
+      "author": {
+        "id": "seed-upload-review",
+        "label": "园区新生"
+      },
+      "date": "2026-11-30",
+      "tags": [
+        "交作业常用"
+      ],
+      "verdict": "recommend"
+    },
+    {
+      "id": "review-fb-study-1",
+      "entityId": "place-fb-3f-fb-3f-study",
+      "rating": 5,
+      "text": "演示评价：想专注做题时，我更喜欢靠窗的位置。",
+      "author": {
+        "id": "seed-space-review",
+        "label": "大一同学"
+      },
+      "date": "2026-12-02",
+      "tags": [
+        "适合自习",
+        "演示空间"
+      ],
+      "verdict": "recommend"
+    },
+    {
+      "id": "review-fb-study-2",
+      "entityId": "place-fb-3f-fb-3f-study",
+      "rating": 4,
+      "text": "演示评价：做小组讨论前先看看现场的使用说明。",
+      "author": {
+        "id": "seed-study-review",
+        "label": "2026 级同学"
+      },
+      "date": "2026-11-25",
+      "tags": [
+        "适合自习",
+        "演示空间"
+      ],
+      "verdict": "recommend"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+.campus-place-panel {
+  --place-sheet-available: calc(100% - var(--campus-sheet-edge) * 2);
+  --place-sheet-max: min(var(--campus-sheet-full), var(--place-sheet-available));
+  --place-sheet-height: min(var(--campus-sheet-peek), var(--place-sheet-available));
+  position: absolute;
+  z-index: 8;
+  inset: auto var(--campus-sheet-edge) var(--campus-sheet-edge);
+  display: flex;
+  height: var(--place-sheet-drag-height, var(--place-sheet-height));
+  min-width: 0;
+  min-height: 0;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-panel);
+  background: var(--bg-surface);
+  contain: layout paint;
+  transition: height 200ms cubic-bezier(.22, 1, .36, 1);
+}
+
+.campus-place-panel[data-dragging] { transition: none; }
+.campus-place-panel[data-snap='1'] { --place-sheet-height: min(var(--place-sheet-available), clamp(var(--campus-sheet-peek), var(--campus-sheet-half), calc(var(--place-sheet-max) - var(--campus-sheet-reserve)))); }
+.campus-place-panel[data-snap='2'] { --place-sheet-height: var(--place-sheet-max); }
+.campus-place-panel[data-snap='0'] .campus-place-body { display: none; }
+.campus-place-panel[data-snap='1'] .campus-place-review--extra { display: none; }
+.campus-place-panel[data-snap='1'] .campus-place-all { display: inline-flex; margin-top: 4px; }
+.campus-place-grip { display: grid; width: 100%; min-height: 23px; flex: none; place-items: center; touch-action: none; cursor: ns-resize; }
+.campus-place-grip span { width: 32px; height: 4px; border-radius: var(--radius-badge); background: var(--border-strong); }
+.campus-place-grip:focus-visible { outline-offset: -3px; }
+.campus-place-header { flex: none; padding: 0 12px 8px; border-bottom: 1px solid var(--border-subtle); }
+.campus-place-panel[data-snap='0'] .campus-place-header { border-bottom-color: transparent; }
+.campus-place-header h2 { min-width: 0; overflow: hidden; color: var(--text-primary); font-size: 16px; text-overflow: ellipsis; white-space: nowrap; }
+.campus-place-header h2:focus { outline-offset: -2px; }
+.campus-place-header p { margin-top: 1px; color: var(--text-secondary); font-size: 12px; }
+.campus-place-header-bar { display: flex; align-items: center; justify-content: space-between; gap: 5px 8px; margin-top: 3px; }
+.campus-place-rating-summary { display: flex; align-items: center; gap: 5px; color: var(--text-secondary); font-size: 11px; white-space: nowrap; }
+.campus-place-rating-summary strong, .campus-place-score { color: var(--text-primary); font-family: var(--font-code); }
+.campus-place-rating-summary strong { font-size: 13px; }
+.campus-place-actions { display: flex; justify-content: flex-start; gap: 5px; flex-wrap: wrap; }
+.campus-place-header .ui-button, .campus-place-form .ui-button { min-height: 34px; padding: 5px 8px; white-space: nowrap; font-size: 12px; }
+.campus-place-header .ui-button:disabled { cursor: default; opacity: .55; }
+.campus-place-body { flex: 1 1 auto; min-height: 0; overflow: auto; overscroll-behavior: contain; padding: 11px 14px 18px; }
+.campus-place-note { margin: 8px 0 0; color: var(--text-secondary); font-size: 12px; }
+.campus-place-source-only { margin-bottom: 9px; color: var(--text-secondary); font-size: 12px; }
+.campus-place-index-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 4px; }
+.campus-place-index-heading p { font-size: 11px; white-space: nowrap; }
+.campus-place-suggestions { display: flex; align-items: center; gap: 5px; margin: 3px -2px -3px; padding: 4px 2px 5px; overflow: auto hidden; overscroll-behavior-inline: contain; scrollbar-width: none; }
+.campus-place-suggestions .campus-place-chip { min-height: 32px; padding-inline: 9px; font-family: var(--font-code); white-space: nowrap; }
+.campus-place-building-list { margin: 0 -6px 10px; }
+.campus-place-building-list > li + li { border-top: 1px solid var(--border-subtle); }
+.campus-place-building-list .compact-row { padding: 5px 6px; }
+.campus-place-building-name { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 7px; }
+.campus-place-panel kbd { align-self: center; padding: 1px 4px; border: 1px solid var(--border-subtle); border-radius: var(--radius-badge); background: var(--bg-subtle); color: var(--text-primary); font-size: 11px; }
+
+.campus-place-panel h3 { font-size: 14px; }
+.campus-reference-note { margin-bottom: 7px; color: var(--text-secondary); font-size: 11px; }
+.campus-reference-note a { display: inline-flex; align-items: center; gap: 2px; margin-inline-start: 5px; color: var(--accent-xjtlu); }
+.campus-place-room { padding: 8px 9px; border: 1px solid var(--border-subtle); border-radius: var(--radius-control); background: var(--bg-subtle); }
+.campus-place-room > div { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 3px 6px; }
+.campus-place-room p { margin-top: 4px; font-size: 12px; color: var(--text-secondary); overflow-wrap: anywhere; }
+.campus-place-room .campus-place-facts { display: flex; flex-wrap: wrap; gap: 2px 10px; }
+.campus-place-facts strong { color: var(--text-primary); font-weight: 640; }
+.campus-place-facilities { padding: 3px 0 10px; }
+.campus-place-room + .campus-place-facilities { margin-top: 9px; }
+.campus-place-facilities p { margin-top: 3px; color: var(--text-secondary); font-size: 12px; }
+.campus-place-floors { display: flex; gap: 4px; margin-top: 4px; overflow: auto hidden; scrollbar-width: none; }
+.campus-place-floors button { min-width: 31px; font-family: var(--font-code); }
+.campus-place-floors button:focus-visible { outline-offset: -2px; }
+.campus-place-facilities ul { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 5px; }
+.campus-place-facilities li { padding: 1px 5px; border-radius: var(--radius-badge); background: var(--bg-subtle); color: var(--text-secondary); font-size: 11px; white-space: nowrap; }
+.campus-place-facilities li span, .campus-place-chip span, .campus-place-review-footer time { font-family: var(--font-code); }
+
+.campus-place-review-section { padding-top: 10px; border-top: 1px solid var(--border-subtle); }
+.campus-place-review-section > h3 { margin-bottom: 6px; }
+.campus-place-review-section > h3 span { margin-left: 3px; color: var(--text-secondary); font-family: var(--font-code); font-weight: 450; font-size: 11px; }
+.campus-place-review-tags { display: flex; align-items: center; flex-wrap: wrap; gap: 4px; }
+.campus-place-chip { display: inline-flex; flex: none; align-items: center; justify-content: center; gap: 4px; min-height: 31px; padding: 3px 7px; border: 1px solid var(--border-strong); border-radius: var(--radius-control); color: var(--text-secondary); background: var(--bg-surface); font-size: 11px; }
+.campus-place-chip:hover { background: var(--bg-hover); }
+.campus-place-chip[aria-pressed='true'] { border-color: var(--border-strong); background: var(--bg-subtle); color: var(--text-primary); font-weight: 650; }
+.campus-place-chip:disabled { cursor: default; opacity: .5; }
+.campus-place-impressions { margin-top: 8px; }
+.campus-place-impressions h4 { margin: 0 0 3px; color: var(--text-secondary); font-size: 11px; font-weight: 620; }
+.campus-place-feedback { margin: 0 0 6px; color: var(--success); font-size: 12px; }
+.campus-place-feedback:empty { display: none; }
+.campus-place-reviews { margin-top: 7px; }
+.campus-place-review { padding: 8px 0; border-top: 1px solid var(--border-subtle); }
+.campus-place-review:focus-visible { outline-offset: -2px; }
+.campus-place-review-top, .campus-place-review-footer { display: flex; align-items: center; gap: 4px; }
+.campus-place-review-top strong { color: var(--text-primary); font-size: 12px; font-weight: 680; overflow-wrap: anywhere; }
+.campus-place-score { margin-left: auto; font-size: 12px; white-space: nowrap; }
+.campus-place-verified { padding: 0 3px; background: var(--success-soft); color: var(--success); border-radius: var(--radius-badge); font-size: 10px; white-space: nowrap; }
+.campus-place-review-location { display: flex; align-items: center; gap: 3px; margin-top: 2px; color: var(--text-secondary); font-size: 11px; overflow-wrap: anywhere; }
+.campus-place-review-text { margin: 3px 0 2px; font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; white-space: pre-wrap; }
+.campus-place-review-footer { justify-content: space-between; color: var(--text-secondary); font-size: 11px; }
+.campus-place-text-action { display: inline-flex; align-items: center; gap: 4px; min-height: 28px; padding: 3px 5px; border: 1px solid transparent; border-radius: var(--radius-control); color: var(--text-secondary); font-size: 11px; line-height: 1.25; white-space: nowrap; }
+.campus-place-text-action:hover { background: var(--bg-hover); }
+.campus-place-text-action[aria-pressed='true'] { background: var(--success-soft); color: var(--success); }
+.campus-place-text-action > span { font-family: var(--font-code); }
+.campus-place-correction { min-height: 22px; color: var(--accent-xjtlu); }
+.campus-place-all { display: none; }
+
+.campus-place-form { display: grid; gap: 9px; margin-bottom: 10px; padding: 10px; border: 1px solid var(--border-strong); border-radius: var(--radius-control); }
+.campus-place-form-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 6px; }
+.campus-place-form label { display: grid; min-width: 0; gap: 3px; color: var(--text-primary); font-size: 12px; font-weight: 620; }
+.campus-place-form select, .campus-place-form textarea { width: 100%; min-height: 37px; padding: 6px 7px; border: 1px solid var(--border-strong); border-radius: var(--radius-control); background: var(--bg-surface); color: var(--text-primary); font-size: 16px; font-weight: 430; }
+.campus-place-form textarea { resize: vertical; }
+.campus-place-form fieldset { min-width: 0; padding: 0; border: 0; }
+.campus-place-form legend { margin: 0 0 4px; font-size: 12px; font-weight: 620; }
+.campus-place-rating > div { display: flex; gap: 5px; }
+.campus-place-rating label { position: relative; display: grid; min-width: 34px; min-height: 34px; place-items: center; cursor: pointer; }
+.campus-place-rating label span { display: grid; width: 100%; height: 100%; place-items: center; border: 1px solid var(--border-strong); border-radius: var(--radius-control); color: var(--text-secondary); font-family: var(--font-code); font-size: 12px; }
+.campus-place-rating input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.campus-place-rating input:checked + span { background: var(--ink-solid); color: var(--bg-surface); }
+.campus-place-rating input:focus-visible + span { outline: 2px solid var(--accent-xjtlu); outline-offset: 1px; }
+.campus-place-form .campus-place-anonymous { display: flex; min-height: 28px; align-items: center; gap: 6px; }
+.campus-place-anonymous input { width: 16px; height: 16px; accent-color: var(--ink-solid); }
+.campus-place-error { color: var(--error); font-size: 12px; }
+
+@media (min-width: 768px) {
+  .campus-place-panel { inset-inline-end: auto; width: min(420px, calc(53% - var(--campus-sheet-edge))); }
+  .campus-place-header { padding-inline: 14px; }
+  .campus-place-form select, .campus-place-form textarea { font-size: 13px; }
+}
+
+@media (max-width: 767px) {
+  .campus-place-body { padding: 9px 12px 14px; }
+  .campus-place-panel[data-snap='1'] .campus-place-review-text { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+  .campus-place-impressions .campus-place-review-tags { flex-wrap: nowrap; overflow: auto hidden; scrollbar-width: none; }
+  .campus-place-panel[data-snap='1'] .campus-place-facilities ul { flex-wrap: nowrap; overflow: auto hidden; scrollbar-width: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .campus-place-panel { transition: none; }
+}

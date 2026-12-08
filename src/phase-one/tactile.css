@@ -1,0 +1,34 @@
+:root body :is(button, a[href], [role="button"], select, summary) {
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 110ms cubic-bezier(.22, 1, .36, 1), background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+:root body :is(button, a[href], [role="button"], select, summary):active:not(:disabled, [aria-disabled="true"]) { transform: scale(.96); }
+:root body :is(.close-button, .search-clear, .map-search-trigger, .post-engagement-button, .my-post-delete, .campus-card-close, .feed-actions button, .campus-scene__controls button):active:not(:disabled, [aria-disabled="true"]) { transform: scale(.92); }
+:root body :is(button, a[href], [role="button"], select, summary):focus-visible { outline: 2px solid rgba(107, 29, 69, .32); outline-offset: 2px; }
+:root body :is(button, select, [role="button"]):is(:disabled, [aria-disabled="true"]) { opacity: .38; cursor: not-allowed; transform: none; }
+svg [role="button"] { transform-box: fill-box; transform-origin: center; }
+
+:root body .tab-link, :root body :is(.community-segments, .home-feed-modes, .library-categories, .campus-region-nav, .campus-location-tabs, .campus-facility-filters, .my-post-filters) button {
+  transition: transform 110ms cubic-bezier(.22, 1, .36, 1), background-color 150ms ease, border-color 150ms ease, color 160ms ease;
+}
+.tab-link svg { transition: transform 160ms ease, color 160ms ease; }
+.tab-link[aria-current="page"] svg { transform: scale(1.06); }
+.feed-row, .library-entity-row, .faculty-list > li, .my-post-row { -webkit-tap-highlight-color: transparent; transition: background-color 150ms ease; }
+@media (hover: hover) {
+  .feed-row:hover, .library-list .library-entity-row:hover, .faculty-list > li:hover, .my-post-row:hover { background-color: var(--bg-subtle); }
+}
+.feed-row:active, .library-list .library-entity-row:active, .faculty-list > li:active, .my-post-row:active { background-color: var(--bg-hover); }
+
+:is(.feed-actions button[aria-pressed], .post-reply-helpful, .wiki-review-helpful, .campus-place-review-footer button, .wiki-actions button[aria-pressed]) svg { transition: color 150ms ease, fill 150ms ease; }
+:is(.feed-actions button[aria-pressed="true"], .post-reply-helpful[aria-pressed="true"], .wiki-review-helpful[aria-pressed="true"], .campus-place-review-footer button[aria-pressed="true"]) { color: var(--accent-xjtlu); }
+.wiki-actions button[aria-pressed="true"] { color: var(--ink-solid); }
+:is(.feed-actions button[aria-pressed="true"], .post-reply-helpful[aria-pressed="true"], .wiki-review-helpful[aria-pressed="true"], .campus-place-review-footer button[aria-pressed="true"], .wiki-actions button[aria-pressed="true"]) svg {
+  fill: currentColor;
+  animation: engagement-pop 260ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root body :is(button, a[href], [role="button"], select, summary), :root body .tab-link, .tab-link svg { transition-duration: .001ms; }
+  :root body :is(button, a[href], [role="button"], select, summary):active:not(:disabled, [aria-disabled="true"]), .tab-link[aria-current="page"] svg { transform: none; }
+  :is(.feed-actions button, .post-reply-helpful, .wiki-review-helpful, .campus-place-review-footer button, .wiki-actions button)[aria-pressed="true"] svg { animation: none; }
+}

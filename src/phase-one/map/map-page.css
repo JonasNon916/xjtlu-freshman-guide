@@ -1,0 +1,139 @@
+.workspace-content.workspace-content--map { width: 100%; max-width: none; padding: 0; }
+.map-search-trigger { display: none; }
+
+.campus-map-page {
+  --campus-nav-bottom: calc(56px + env(safe-area-inset-bottom));
+  --campus-sheet-edge: 8px;
+  --campus-sheet-peek: 105px;
+  --campus-sheet-half: 48dvh;
+  --campus-sheet-full: 88dvh;
+  --campus-sheet-reserve: 42%;
+  display: flex;
+  flex-direction: column;
+  height: calc(100dvh - var(--header-height) - var(--campus-nav-bottom));
+  min-width: 0;
+}
+
+.campus-map-header { display: grid; flex: none; gap: 5px; padding: 5px 12px 7px; border-bottom: 1px solid var(--border-subtle); }
+.campus-map-heading { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+.campus-map-heading h1 { font-size: 18px; }
+.campus-source-button { display: inline-flex; align-items: center; gap: 5px; min-height: 31px; padding-inline: 7px; border: 1px solid var(--border-subtle); border-radius: var(--radius-control); background: var(--bg-surface); color: var(--text-secondary); font-size: 12px; white-space: nowrap; }
+.campus-source-button:hover { background: var(--bg-hover); }
+.campus-original-dialog { width: min(100%, 940px); }
+.campus-original-body a { display: inline-flex; width: fit-content; align-items: center; gap: 5px; color: var(--accent-xjtlu); font-size: 13px; }
+.campus-original-body img { display: block; width: 100%; height: auto; border: 1px solid var(--border-subtle); }
+.campus-region-nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2px; padding: 2px; border: 1px solid var(--border-subtle); border-radius: var(--radius-control); background: var(--bg-subtle); }
+.campus-region-nav button, .campus-location-tabs button, .campus-facility-filters button { min-width: 0; min-height: 30px; padding: 2px 3px; border: 1px solid transparent; border-radius: var(--radius-control); color: var(--text-secondary); font-size: 11px; font-weight: 550; text-align: center; white-space: nowrap; }
+.campus-region-nav button[aria-pressed="true"], .campus-location-tabs button[aria-pressed="true"], .campus-facility-filters button[aria-pressed="true"] { border-color: var(--border-strong); background: var(--bg-surface); color: var(--text-primary); font-weight: 650; }
+.campus-region-nav button:focus-visible, .campus-location-tabs button:focus-visible, .campus-facility-filters button:focus-visible { outline-offset: -2px; }
+.campus-location-tabs { display: flex; gap: 4px; }
+.campus-location-tabs button { min-height: 25px; padding-inline: 5px; }
+.campus-location-tabs button span { color: var(--text-secondary); font-size: 10px; }
+
+.campus-map-layout, .campus-map-viewport, .campus-map-stage { min-width: 0; min-height: 0; }
+.campus-map-layout { position: relative; isolation: isolate; flex: 1; overflow: hidden; }
+.campus-map-viewport, .campus-map-stage { position: absolute; inset: 0; }
+.campus-map-toolbar { position: absolute; z-index: 3; inset: 9px auto auto 10px; display: flex; max-width: calc(100% - 70px); min-height: 34px; align-items: center; gap: 6px; padding: 1px 7px 1px 3px; border: 1px solid var(--border-subtle); border-radius: var(--radius-control); background: var(--bg-surface); }
+.campus-map-page[data-indoor] .campus-map-toolbar { max-width: calc(100% - 112px); }
+.campus-map-location { display: flex; min-width: 0; flex-wrap: wrap; align-items: baseline; gap: 4px; padding-inline-start: 6px; border-left: 1px solid var(--border-subtle); color: var(--text-secondary); font-size: 11px; font-weight: 550; overflow-wrap: anywhere; }
+.campus-map-location strong { color: var(--text-primary); font-weight: 675; }
+.campus-location-floor { padding: 0 4px; border-radius: var(--radius-badge); background: var(--bg-subtle); color: var(--text-primary); font-family: var(--font-code); font-size: 11px; }
+.campus-overview-action { display: inline-flex; min-height: 30px; flex: none; align-items: center; gap: 3px; padding: 2px 4px; border-radius: var(--radius-control); color: var(--text-secondary); font-size: 11px; }
+.campus-facility-filters { position: absolute; z-index: 3; inset: 51px auto auto 10px; display: flex; max-width: calc(100% - 112px); gap: 4px; padding: 2px 4px; overflow-x: auto; overscroll-behavior-inline: contain; border: 1px solid var(--border-subtle); border-radius: var(--radius-control); background: var(--bg-surface); scrollbar-width: none; }
+.campus-facility-filters::-webkit-scrollbar { display: none; }
+.campus-facility-filters button { min-height: 30px; flex: none; padding-inline: 6px; }
+.campus-facility-filters button[aria-pressed="true"] { background: var(--bg-subtle); }
+
+.campus-map-stage { --map-scene-bottom: calc(var(--campus-sheet-peek) + var(--campus-sheet-edge)); overflow: hidden; background: #F3F1EC; }
+.campus-map-page[data-indoor] .campus-map-stage { --campus-controls-inset: 50px; }
+.campus-scene-host { position: absolute; inset: 0; }
+.campus-floor-rail { position: absolute; z-index: 4; top: 10px; right: 8px; max-height: calc(100% - var(--map-scene-bottom) - 14px); overflow-y: auto; overscroll-behavior-y: contain; border: 1px solid var(--border-strong); border-radius: var(--radius-control); background: var(--bg-surface); scrollbar-width: thin; }
+.campus-floor-rail button { display: block; width: 33px; height: 33px; padding: 0; border: 1px solid transparent; color: var(--text-primary); font-family: var(--font-code); font-size: 12px; font-weight: 610; }
+.campus-floor-rail button + button { border-top-color: var(--border-subtle); }
+.campus-floor-rail button[aria-pressed="true"] { border-color: var(--ink-solid); background: var(--ink-solid); color: var(--bg-surface); }
+.campus-floor-rail button:focus-visible { outline-offset: -3px; }
+.campus-empty-facility { position: absolute; left: 10px; bottom: calc(8px + var(--map-scene-bottom)); max-width: calc(100% - 92px); padding: 5px 8px; border: 1px solid var(--border-subtle); border-radius: var(--radius-control); background: var(--bg-surface); color: var(--text-secondary); font-size: 12px; }
+
+.campus-room-card { position: absolute; z-index: 5; left: 8px; bottom: calc(7px + var(--map-scene-bottom)); width: max-content; max-width: min(350px, calc(100% - 102px)); padding: 6px 8px; border: 1px solid var(--border-strong); border-radius: var(--radius-panel); background: var(--bg-surface); }
+.campus-room-card-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; }
+.campus-room-card-heading > div { display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 6px; color: var(--text-secondary); font-size: 11px; overflow-wrap: anywhere; }
+.campus-room-card-heading strong { color: var(--text-primary); font-family: var(--font-code); font-weight: 660; font-size: 13px; }
+.campus-card-close { display: grid; place-items: center; width: 25px; height: 25px; flex: none; margin: -2px -2px 0 0; border-radius: var(--radius-control); }
+.campus-office-person { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.campus-office-person strong { font-size: 13px; }
+.campus-office-person .pill { background: var(--bg-subtle); color: var(--text-secondary); font-size: 10px; }
+.campus-office-person .pill--accent { background: var(--accent-xjtlu-soft); color: var(--accent-xjtlu); }
+.campus-office-contact p, .campus-room-route, .campus-room-facts { margin-top: 3px; color: var(--text-secondary); line-height: 1.45; font-size: 11px; }
+.campus-room-route, .campus-room-facts span { display: flex; align-items: flex-start; gap: 3px; }
+.campus-room-facts { display: flex; flex-wrap: wrap; gap: 3px 9px; }
+.campus-room-actions { display: flex; flex-wrap: wrap; gap: 3px 6px; margin-top: 3px; }
+.campus-room-actions button, .campus-room-actions a { display: inline-flex; min-height: 28px; align-items: center; gap: 3px; padding-inline: 3px; border-radius: var(--radius-badge); color: var(--accent-xjtlu); font-size: 11px; font-weight: 600; }
+.campus-office-contact .campus-copy-note { color: var(--success); }
+.campus-copy-input { width: 100%; min-width: 0; padding: 2px 4px; border: 1px solid var(--border-strong); border-radius: var(--radius-badge); font-family: var(--font-code); font-size: 11px; }
+
+@media (hover: hover) {
+  .campus-overview-action:hover, .campus-region-nav button:hover, .campus-location-tabs button:hover, .campus-facility-filters button:hover, .campus-floor-rail button:hover:not([aria-pressed="true"]), .campus-card-close:hover, .campus-room-actions button:hover, .campus-room-actions a:hover { background-color: var(--bg-hover); }
+}
+
+@media (max-width: 767px) {
+  .top-area[data-compact-search] .map-search-trigger { display: grid; width: 34px; height: 34px; place-items: center; border: 1px solid var(--border-subtle); border-radius: var(--radius-control); background: var(--bg-surface); }
+  .top-area[data-compact-search] .identity-control select { width: 103px; }
+  .top-area[data-compact-search] .search-wrap { display: none; position: absolute; inset: 100% 0 auto; background: var(--bg-canvas); }
+  .top-area[data-compact-search="open"] .search-wrap { display: block; }
+  .campus-map-page:not([data-sheet-snap="0"]) .campus-room-card, .campus-map-page:not([data-sheet-snap="0"]) .campus-empty-facility { display: none; }
+  .campus-map-page[data-sheet-snap="1"] .campus-scene__controls button { min-height: 32px; }
+
+  .campus-map-page .campus-place-panel[data-snap="1"]:not(.campus-place-panel--index) .campus-place-header > p,
+  .campus-map-page .campus-place-panel[data-snap="1"] .campus-place-room { display: none; }
+  .campus-map-page .campus-place-panel[data-snap="1"] .campus-place-body { padding-block: 5px 8px; }
+  .campus-map-page .campus-place-panel[data-snap="1"] .campus-place-facilities { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: baseline; gap: 3px 7px; margin: 0; padding: 0 0 5px; }
+  .campus-map-page .campus-place-panel[data-snap="1"] .campus-place-facilities p { margin: 0; }
+  .campus-map-page .campus-place-panel[data-snap="1"] .campus-place-facilities ul { grid-column: 1 / -1; margin: 0; }
+  .campus-map-page .campus-place-panel[data-snap="1"] .campus-place-floors { grid-column: 1 / -1; margin: 0; }
+  .campus-map-page .campus-place-panel[data-snap="1"] .campus-place-floors ~ .campus-place-facility-types { display: none; }
+  .campus-map-page .campus-place-panel[data-snap="1"] .campus-place-review-section { padding-top: 4px; }
+  .campus-map-page .campus-place-panel[data-snap="1"] .campus-place-review-section > h3 { margin-bottom: 3px; }
+  .campus-map-page .campus-place-panel[data-snap="1"] .campus-place-chip { min-height: 24px; padding-block: 1px; }
+  .campus-map-page .campus-place-panel[data-snap="1"] .campus-place-impressions { margin-top: 3px; }
+  .campus-map-page .campus-place-panel[data-snap="1"] .campus-place-impressions h4 { height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); }
+  .campus-map-page .campus-place-panel[data-snap="1"] .campus-place-reviews { margin-top: 3px; }
+  .campus-map-page .campus-place-panel[data-snap="1"] .campus-place-review:not(.campus-place-review--extra) { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 4px; align-items: center; padding-block: 2px; }
+  .campus-map-page .campus-place-panel[data-snap="1"] .campus-place-review-top { grid-row: 1; }
+  .campus-map-page .campus-place-panel[data-snap="1"] .campus-place-score { margin-inline-start: 3px; }
+  .campus-map-page .campus-place-panel[data-snap="1"] .campus-place-review-footer { grid-row: 1; grid-column: 2; }
+  .campus-map-page .campus-place-panel[data-snap="1"] .campus-place-review-location,
+  .campus-map-page .campus-place-panel[data-snap="1"] .campus-place-review-footer time { display: none; }
+  .campus-map-page .campus-place-panel[data-snap="1"] .campus-place-review-text { grid-column: 1 / -1; display: block; overflow: hidden; margin: 0; color: var(--text-secondary); font-size: 12px; white-space: nowrap; text-overflow: ellipsis; }
+  .campus-map-page .campus-place-panel[data-snap="1"] .campus-place-review-footer .campus-place-text-action { min-height: 21px; padding-block: 0; }
+}
+
+@media (min-width: 768px) {
+  .campus-map-page { --campus-nav-bottom: 0px; --campus-sheet-edge: 14px; --campus-sheet-reserve: 105px; height: calc(100dvh - var(--header-height)); }
+  .campus-map-header { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "regions heading" "areas heading"; gap: 5px 18px; align-items: center; padding: 8px 16px 7px; }
+  .campus-map-heading { grid-area: heading; gap: 16px; }
+  .campus-map-heading h1 { font-size: 22px; }
+  .campus-region-nav { grid-area: regions; width: min(100%, 500px); }
+  .campus-region-nav button { min-height: 34px; padding-inline: 5px; font-size: 12px; }
+  .campus-location-tabs { grid-area: areas; }
+  .campus-map-toolbar { left: 14px; min-height: 38px; }
+  .campus-map-location { font-size: 13px; }
+  .campus-overview-action { font-size: 12px; }
+  .campus-facility-filters { top: 53px; left: 14px; padding: 2px 5px; }
+  .campus-facility-filters button { min-height: 33px; padding-inline: 7px; font-size: 12px; }
+  .campus-map-stage { --map-scene-bottom: 0px; }
+  .campus-floor-rail { top: 12px; right: 10px; }
+  .campus-floor-rail button { width: 36px; height: 36px; }
+  .campus-room-card { right: 14px; left: auto; bottom: 14px; max-width: min(350px, 48%); padding: 8px 10px; }
+  .campus-empty-facility { right: 14px; left: auto; }
+}
+
+@media (min-width: 768px) and (max-width: 1080px) {
+  .app-frame--map { grid-template-columns: 62px minmax(0, 1fr); }
+  .app-frame--map .side-nav { padding-inline: 7px; }
+  .app-frame--map .side-nav .tab-link { justify-content: center; padding-inline: 0; }
+  .app-frame--map .side-nav .tab-link span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+
+@media (min-width: 1081px) {
+  .campus-map-header { padding-inline: 19px; }
+}

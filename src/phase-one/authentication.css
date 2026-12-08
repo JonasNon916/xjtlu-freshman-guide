@@ -1,0 +1,41 @@
+.access-overlay { z-index: 52; }
+.access-dialog { z-index: 53; width: min(100%, 520px); }
+.access-form { display: grid; gap: 10px; }
+.access-email-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 6px; }
+.access-email-row .ui-button { min-height: 42px; padding-inline: 6px; white-space: nowrap; font-size: 12px; }
+.access-email-row .ui-button svg { display: none; }
+.access-note { color: var(--text-secondary); font-size: 12px; overflow-wrap: anywhere; }
+.access-note code, .access-demo-code strong { font-family: var(--font-code); }
+.access-demo-code { padding: 6px 9px; border: 1px solid var(--border-subtle); border-radius: var(--radius-control); color: var(--success); background: var(--success-soft); font-size: 13px; }
+.access-demo-code strong { padding-inline-start: 3px; }
+.access-affiliation label:last-child { grid-column: 1 / -1; }
+.access-privacy { display: flex; align-items: flex-start; gap: 5px; padding: 7px 8px; border: 1px solid var(--border-subtle); border-radius: var(--radius-control); color: var(--text-secondary); background: var(--bg-subtle); font-size: 11px; }
+.access-privacy svg { margin-top: 1px; }
+.access-issue { padding: 6px 8px; border-radius: var(--radius-control); color: var(--error); background: var(--error-soft); font-size: 13px; }
+.access-staff-demo { color: var(--text-secondary); font-size: 12px; }
+.access-staff-demo summary { width: fit-content; cursor: pointer; }
+.access-staff-demo p { padding-inline-start: 10px; overflow-wrap: anywhere; }
+.access-staff-demo code { font-family: var(--font-code); }
+.access-toast { position: fixed; z-index: 70; inset-inline-end: 14px; inset-block-end: calc(70px + env(safe-area-inset-bottom)); max-width: min(360px, calc(100% - 28px)); padding: 7px 11px; border: 1px solid var(--border-strong); border-radius: var(--radius-control); color: var(--success); background: var(--success-soft); font-size: 13px; }
+.identity-control.identity-control--maintainer select { border-color: var(--accent-xjtlu); }
+.public-author { display: inline-flex; min-width: 0; align-items: center; flex-wrap: wrap; gap: 3px 6px; }
+.public-author .passport-level-badge { flex: none; }
+.public-achievement { display: inline-flex; align-items: center; color: var(--text-secondary); }
+.discussion-reply-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.discussion-reply-tools, .wiki-contribution-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+.discussion-reply-tools .ui-button { min-height: 31px; padding: 3px 7px; font-size: 12px; }
+.wiki-contribution-actions { margin-top: 8px; }
+.compose-media { display: grid; gap: 5px; }
+.compose-media img, .discussion-photo { max-width: 100%; max-height: 240px; object-fit: contain; object-position: left; border-radius: var(--radius-control); border: 1px solid var(--border-subtle); }
+.compose-media p { color: var(--text-secondary); font-size: 12px; }
+.discussion-detail > .discussion-photo { width: auto; }
+.feed-photo { width: 45px; height: 32px; object-fit: cover; border: 1px solid var(--border-subtle); border-radius: var(--radius-control); }
+.wiki-review-helpful { margin-top: 6px; min-height: 27px; padding: 2px 6px; font-size: 12px; }
+.wiki-review-helpful[aria-pressed="true"] { color: var(--success); background: var(--success-soft); }
+.campus-loading { padding: 14px var(--gutter); color: var(--text-secondary); }
+
+@media (min-width: 768px) {
+  .access-dialog { width: min(calc(100vw - 32px), 520px); }
+  .access-email-row .ui-button svg { display: inline; }
+  .access-toast { inset-block-end: 20px; }
+}

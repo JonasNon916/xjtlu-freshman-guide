@@ -1,0 +1,50 @@
+{
+  "taicangMaker": {
+    "id": "TC-MAKER",
+    "code": "C",
+    "name": "浦创汇 · 创客空间",
+    "en": "Taicang Entrepreneurship Incubator",
+    "aliases": ["创客空间", "太仓创客空间", "太仓C栋", "浦创汇", "makerspace"],
+    "campusId": "taicang",
+    "x": 14,
+    "y": 48,
+    "w": 15,
+    "d": 14,
+    "h": 8,
+    "source": {
+      "label": "西浦创业家学院（太仓）行业发展项目",
+      "url": "https://www.xjtlu.edu.cn/zh/study/departments/entrepreneur-college-taicang/education/professional-development-programme"
+    },
+    "locationNote": "校方资料将浦创汇标在 C 栋。白模位置、示意楼层及室内点位用于演示，入校后请核对校方指引。",
+    "floors": [
+      {
+        "id": "1F",
+        "label": "1F（示意）",
+        "rooms": [
+          {
+            "id": "TC-MAKER-1F-incubator",
+            "type": "maker",
+            "x": 12,
+            "y": 12,
+            "w": 49,
+            "d": 30,
+            "code": "浦创汇",
+            "name": "创业项目协作区（示意）",
+            "directions": "联系西浦创业与企业港核对活动地点与参加条件。"
+          },
+          {
+            "id": "TC-MAKER-1F-access",
+            "type": "access",
+            "x": 69,
+            "y": 61,
+            "w": 20,
+            "d": 24,
+            "code": "入口 / 电梯",
+            "name": "出入口（示意）",
+            "directions": "到达 C 栋后按现场导视通行。"
+          }
+        ]
+      }
+    ]
+  }
+}

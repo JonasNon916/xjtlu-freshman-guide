@@ -1,0 +1,3015 @@
+{
+  "campuses": [
+    {
+      "id": "north",
+      "label": "工业园区 · 中校区",
+      "shortLabel": "中校区",
+      "buildings": [
+        {
+          "id": "FB",
+          "code": "FB",
+          "name": "基础楼",
+          "en": "Foundation Building",
+          "campusId": "north",
+          "x": 12,
+          "y": 15,
+          "w": 27,
+          "d": 21,
+          "h": 15,
+          "floors": [
+            {
+              "id": "B1",
+              "label": "B1",
+              "rooms": [
+                {
+                  "id": "FB-B108",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 26,
+                  "d": 27,
+                  "code": "FB B108",
+                  "name": "研讨教室",
+                  "capacity": 28,
+                  "outlets": "靠墙有插座",
+                  "directions": "从主入口乘电梯到 B1，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "FB-B120",
+                  "type": "office",
+                  "x": 40,
+                  "y": 9,
+                  "w": 22,
+                  "d": 27,
+                  "code": "FB B120",
+                  "name": "教学办公室",
+                  "directions": "从主入口乘电梯到 B1，走到主走廊中段，办公室位于走廊上侧。"
+                },
+                {
+                  "id": "FB-B1-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 9,
+                  "w": 24,
+                  "d": 27,
+                  "code": "自习区",
+                  "name": "安静自习区",
+                  "capacity": 12,
+                  "outlets": "长桌两端有墙插",
+                  "directions": "从主入口乘电梯到 B1，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "FB-B1-print",
+                  "type": "print",
+                  "x": 8,
+                  "y": 64,
+                  "w": 22,
+                  "d": 25,
+                  "code": "打印角",
+                  "name": "自助打印复印",
+                  "outlets": "一台自助打印机",
+                  "directions": "从主入口乘电梯到 B1，经过主走廊后向左进入公共服务角。"
+                },
+                {
+                  "id": "FB-B1-amenity",
+                  "type": "amenity",
+                  "x": 37,
+                  "y": 64,
+                  "w": 24,
+                  "d": 25,
+                  "code": "饮水/卫生间",
+                  "name": "饮水与卫生间",
+                  "directions": "从主入口乘电梯到 B1，沿走廊找到中段的饮水与卫生间标识。"
+                },
+                {
+                  "id": "FB-B1-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 25,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "1F",
+              "label": "1F",
+              "rooms": [
+                {
+                  "id": "FB-108",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 29,
+                  "d": 26,
+                  "code": "FB 108",
+                  "name": "多媒体教室",
+                  "capacity": 36,
+                  "outlets": "后排和靠墙座位有插座",
+                  "directions": "从主入口进入，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "FB-120",
+                  "type": "office",
+                  "x": 43,
+                  "y": 9,
+                  "w": 19,
+                  "d": 26,
+                  "code": "FB 120",
+                  "name": "教学办公室",
+                  "directions": "从主入口进入，走到主走廊中段，办公室位于走廊上侧。"
+                },
+                {
+                  "id": "FB-1F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 9,
+                  "w": 24,
+                  "d": 26,
+                  "code": "自习区",
+                  "name": "窗边自习区",
+                  "capacity": 15,
+                  "outlets": "窗边双人桌配墙插",
+                  "directions": "从主入口进入，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "FB-1F-print",
+                  "type": "print",
+                  "x": 8,
+                  "y": 64,
+                  "w": 22,
+                  "d": 24,
+                  "code": "打印角",
+                  "name": "自助打印复印",
+                  "outlets": "一台自助打印机",
+                  "directions": "从主入口进入，经过主走廊后向左进入公共服务角。"
+                },
+                {
+                  "id": "FB-1F-amenity",
+                  "type": "amenity",
+                  "x": 37,
+                  "y": 64,
+                  "w": 24,
+                  "d": 24,
+                  "code": "饮水/卫生间",
+                  "name": "饮水与卫生间",
+                  "directions": "从主入口进入，沿走廊找到中段的饮水与卫生间标识。"
+                },
+                {
+                  "id": "FB-1F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 24,
+                  "code": "入口 / 电梯",
+                  "name": "主入口与电梯",
+                  "directions": "进主入口后向右，电梯旁有楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "2F",
+              "label": "2F",
+              "rooms": [
+                {
+                  "id": "FB-208",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "FB 208",
+                  "name": "研讨教室",
+                  "capacity": 44,
+                  "outlets": "靠墙有插座",
+                  "directions": "从主入口乘电梯到 2F，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "FB-220",
+                  "type": "office",
+                  "x": 38,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "FB 220",
+                  "name": "教学办公室",
+                  "directions": "从主入口乘电梯到 2F，走到主走廊中段，办公室位于走廊上侧。"
+                },
+                {
+                  "id": "FB-2F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "自习区",
+                  "name": "安静自习区",
+                  "capacity": 18,
+                  "outlets": "长桌两端有墙插",
+                  "directions": "从主入口乘电梯到 2F，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "FB-2F-print",
+                  "type": "print",
+                  "x": 8,
+                  "y": 60,
+                  "w": 22,
+                  "d": 28,
+                  "code": "打印角",
+                  "name": "自助打印复印",
+                  "outlets": "一台自助打印机",
+                  "directions": "从主入口乘电梯到 2F，经过主走廊后向左进入公共服务角。"
+                },
+                {
+                  "id": "FB-2F-amenity",
+                  "type": "amenity",
+                  "x": 37,
+                  "y": 60,
+                  "w": 24,
+                  "d": 28,
+                  "code": "饮水/卫生间",
+                  "name": "饮水与卫生间",
+                  "directions": "从主入口乘电梯到 2F，沿走廊找到中段的饮水与卫生间标识。"
+                },
+                {
+                  "id": "FB-2F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 60,
+                  "w": 24,
+                  "d": 28,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "3F",
+              "label": "3F",
+              "rooms": [
+                {
+                  "id": "FB-308",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 26,
+                  "d": 27,
+                  "code": "FB 308",
+                  "name": "多媒体教室",
+                  "capacity": 52,
+                  "outlets": "后排和靠墙座位有插座",
+                  "directions": "从主入口乘电梯到 3F，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "FB352",
+                  "type": "office",
+                  "x": 40,
+                  "y": 9,
+                  "w": 22,
+                  "d": 27,
+                  "code": "FB 352",
+                  "name": "教师办公室",
+                  "facultyId": "mia-wu",
+                  "directions": "从主入口乘电梯到 3F，走到主走廊中段，办公室位于走廊上侧。"
+                },
+                {
+                  "id": "FB-3F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 9,
+                  "w": 24,
+                  "d": 27,
+                  "code": "自习区",
+                  "name": "窗边自习区",
+                  "capacity": 21,
+                  "outlets": "窗边双人桌配墙插",
+                  "directions": "从主入口乘电梯到 3F，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "FB-3F-print",
+                  "type": "print",
+                  "x": 8,
+                  "y": 64,
+                  "w": 22,
+                  "d": 25,
+                  "code": "打印角",
+                  "name": "自助打印复印",
+                  "outlets": "一台自助打印机",
+                  "directions": "从主入口乘电梯到 3F，经过主走廊后向左进入公共服务角。"
+                },
+                {
+                  "id": "FB-3F-amenity",
+                  "type": "amenity",
+                  "x": 37,
+                  "y": 64,
+                  "w": 24,
+                  "d": 25,
+                  "code": "饮水/卫生间",
+                  "name": "饮水与卫生间",
+                  "directions": "从主入口乘电梯到 3F，沿走廊找到中段的饮水与卫生间标识。"
+                },
+                {
+                  "id": "FB-3F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 25,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "4F",
+              "label": "4F",
+              "rooms": [
+                {
+                  "id": "FB-408",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 29,
+                  "d": 26,
+                  "code": "FB 408",
+                  "name": "研讨教室",
+                  "capacity": 60,
+                  "outlets": "靠墙有插座",
+                  "directions": "从主入口乘电梯到 4F，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "FB456",
+                  "type": "office",
+                  "x": 43,
+                  "y": 9,
+                  "w": 19,
+                  "d": 26,
+                  "code": "FB 456",
+                  "name": "教师办公室",
+                  "facultyId": "alex-chen",
+                  "directions": "从主入口乘电梯到 4F，走到主走廊中段，办公室位于走廊上侧。"
+                },
+                {
+                  "id": "FB-4F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 9,
+                  "w": 24,
+                  "d": 26,
+                  "code": "自习区",
+                  "name": "安静自习区",
+                  "capacity": 24,
+                  "outlets": "长桌两端有墙插",
+                  "directions": "从主入口乘电梯到 4F，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "FB-4F-print",
+                  "type": "print",
+                  "x": 8,
+                  "y": 64,
+                  "w": 22,
+                  "d": 24,
+                  "code": "打印角",
+                  "name": "自助打印复印",
+                  "outlets": "一台自助打印机",
+                  "directions": "从主入口乘电梯到 4F，经过主走廊后向左进入公共服务角。"
+                },
+                {
+                  "id": "FB-4F-amenity",
+                  "type": "amenity",
+                  "x": 37,
+                  "y": 64,
+                  "w": 24,
+                  "d": 24,
+                  "code": "饮水/卫生间",
+                  "name": "饮水与卫生间",
+                  "directions": "从主入口乘电梯到 4F，沿走廊找到中段的饮水与卫生间标识。"
+                },
+                {
+                  "id": "FB-4F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 24,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "5F",
+              "label": "5F",
+              "rooms": [
+                {
+                  "id": "FB-508",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "FB 508",
+                  "name": "多媒体教室",
+                  "capacity": 68,
+                  "outlets": "后排和靠墙座位有插座",
+                  "directions": "从主入口乘电梯到 5F，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "FB512",
+                  "type": "office",
+                  "x": 38,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "FB 512",
+                  "name": "教师办公室",
+                  "facultyId": "sam-taylor",
+                  "directions": "从主入口乘电梯到 5F，走到主走廊中段，办公室位于走廊上侧。"
+                },
+                {
+                  "id": "FB-5F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "自习区",
+                  "name": "窗边自习区",
+                  "capacity": 27,
+                  "outlets": "窗边双人桌配墙插",
+                  "directions": "从主入口乘电梯到 5F，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "FB-5F-print",
+                  "type": "print",
+                  "x": 8,
+                  "y": 60,
+                  "w": 22,
+                  "d": 28,
+                  "code": "打印角",
+                  "name": "自助打印复印",
+                  "outlets": "一台自助打印机",
+                  "directions": "从主入口乘电梯到 5F，经过主走廊后向左进入公共服务角。"
+                },
+                {
+                  "id": "FB-5F-amenity",
+                  "type": "amenity",
+                  "x": 37,
+                  "y": 60,
+                  "w": 24,
+                  "d": 28,
+                  "code": "饮水/卫生间",
+                  "name": "饮水与卫生间",
+                  "directions": "从主入口乘电梯到 5F，沿走廊找到中段的饮水与卫生间标识。"
+                },
+                {
+                  "id": "FB-5F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 60,
+                  "w": 24,
+                  "d": 28,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "SA",
+          "code": "SA",
+          "name": "理科楼 A",
+          "en": "Science Building A",
+          "campusId": "north",
+          "x": 49,
+          "y": 12,
+          "w": 16,
+          "d": 23,
+          "h": 12,
+          "floors": [
+            {
+              "id": "B1",
+              "label": "B1",
+              "rooms": [
+                {
+                  "id": "SA-B108",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 26,
+                  "d": 27,
+                  "code": "SA B108",
+                  "name": "研讨教室",
+                  "capacity": 28,
+                  "outlets": "靠墙有插座",
+                  "directions": "从主入口乘电梯到 B1，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "SA-B120",
+                  "type": "office",
+                  "x": 40,
+                  "y": 9,
+                  "w": 22,
+                  "d": 27,
+                  "code": "SA B120",
+                  "name": "教学办公室",
+                  "directions": "从主入口乘电梯到 B1，走到主走廊中段，办公室位于走廊上侧。"
+                },
+                {
+                  "id": "SA-B1-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 9,
+                  "w": 24,
+                  "d": 27,
+                  "code": "自习区",
+                  "name": "安静自习区",
+                  "capacity": 12,
+                  "outlets": "长桌两端有墙插",
+                  "directions": "从主入口乘电梯到 B1，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "SA-B1-print",
+                  "type": "print",
+                  "x": 8,
+                  "y": 64,
+                  "w": 22,
+                  "d": 25,
+                  "code": "打印角",
+                  "name": "自助打印复印",
+                  "outlets": "一台自助打印机",
+                  "directions": "从主入口乘电梯到 B1，经过主走廊后向左进入公共服务角。"
+                },
+                {
+                  "id": "SA-B1-amenity",
+                  "type": "amenity",
+                  "x": 37,
+                  "y": 64,
+                  "w": 24,
+                  "d": 25,
+                  "code": "饮水/卫生间",
+                  "name": "饮水与卫生间",
+                  "directions": "从主入口乘电梯到 B1，沿走廊找到中段的饮水与卫生间标识。"
+                },
+                {
+                  "id": "SA-B1-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 25,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "1F",
+              "label": "1F",
+              "rooms": [
+                {
+                  "id": "SA-108",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 29,
+                  "d": 26,
+                  "code": "SA 108",
+                  "name": "多媒体教室",
+                  "capacity": 36,
+                  "outlets": "后排和靠墙座位有插座",
+                  "directions": "从主入口进入，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "SA-120",
+                  "type": "office",
+                  "x": 43,
+                  "y": 9,
+                  "w": 19,
+                  "d": 26,
+                  "code": "SA 120",
+                  "name": "教学办公室",
+                  "directions": "从主入口进入，走到主走廊中段，办公室位于走廊上侧。"
+                },
+                {
+                  "id": "SA-1F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 9,
+                  "w": 24,
+                  "d": 26,
+                  "code": "自习区",
+                  "name": "窗边自习区",
+                  "capacity": 15,
+                  "outlets": "窗边双人桌配墙插",
+                  "directions": "从主入口进入，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "SA-1F-print",
+                  "type": "print",
+                  "x": 8,
+                  "y": 64,
+                  "w": 22,
+                  "d": 24,
+                  "code": "打印角",
+                  "name": "自助打印复印",
+                  "outlets": "一台自助打印机",
+                  "directions": "从主入口进入，经过主走廊后向左进入公共服务角。"
+                },
+                {
+                  "id": "SA-1F-amenity",
+                  "type": "amenity",
+                  "x": 37,
+                  "y": 64,
+                  "w": 24,
+                  "d": 24,
+                  "code": "饮水/卫生间",
+                  "name": "饮水与卫生间",
+                  "directions": "从主入口进入，沿走廊找到中段的饮水与卫生间标识。"
+                },
+                {
+                  "id": "SA-1F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 24,
+                  "code": "入口 / 电梯",
+                  "name": "主入口与电梯",
+                  "directions": "进主入口后向右，电梯旁有楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "2F",
+              "label": "2F",
+              "rooms": [
+                {
+                  "id": "SA-208",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "SA 208",
+                  "name": "研讨教室",
+                  "capacity": 44,
+                  "outlets": "靠墙有插座",
+                  "directions": "从主入口乘电梯到 2F，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "SA236",
+                  "type": "office",
+                  "x": 38,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "SA 236",
+                  "name": "教师办公室",
+                  "facultyId": "julia-gu",
+                  "directions": "从主入口乘电梯到 2F，走到主走廊中段，办公室位于走廊上侧。"
+                },
+                {
+                  "id": "SA-2F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "自习区",
+                  "name": "安静自习区",
+                  "capacity": 18,
+                  "outlets": "长桌两端有墙插",
+                  "directions": "从主入口乘电梯到 2F，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "SA-2F-print",
+                  "type": "print",
+                  "x": 8,
+                  "y": 60,
+                  "w": 22,
+                  "d": 28,
+                  "code": "打印角",
+                  "name": "自助打印复印",
+                  "outlets": "一台自助打印机",
+                  "directions": "从主入口乘电梯到 2F，经过主走廊后向左进入公共服务角。"
+                },
+                {
+                  "id": "SA-2F-amenity",
+                  "type": "amenity",
+                  "x": 37,
+                  "y": 60,
+                  "w": 24,
+                  "d": 28,
+                  "code": "饮水/卫生间",
+                  "name": "饮水与卫生间",
+                  "directions": "从主入口乘电梯到 2F，沿走廊找到中段的饮水与卫生间标识。"
+                },
+                {
+                  "id": "SA-2F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 60,
+                  "w": 24,
+                  "d": 28,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "3F",
+              "label": "3F",
+              "rooms": [
+                {
+                  "id": "SA-308",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 26,
+                  "d": 27,
+                  "code": "SA 308",
+                  "name": "多媒体教室",
+                  "capacity": 52,
+                  "outlets": "后排和靠墙座位有插座",
+                  "directions": "从主入口乘电梯到 3F，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "SA-320",
+                  "type": "office",
+                  "x": 40,
+                  "y": 9,
+                  "w": 22,
+                  "d": 27,
+                  "code": "SA 320",
+                  "name": "教学办公室",
+                  "directions": "从主入口乘电梯到 3F，走到主走廊中段，办公室位于走廊上侧。"
+                },
+                {
+                  "id": "SA-3F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 9,
+                  "w": 24,
+                  "d": 27,
+                  "code": "自习区",
+                  "name": "窗边自习区",
+                  "capacity": 21,
+                  "outlets": "窗边双人桌配墙插",
+                  "directions": "从主入口乘电梯到 3F，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "SA-3F-print",
+                  "type": "print",
+                  "x": 8,
+                  "y": 64,
+                  "w": 22,
+                  "d": 25,
+                  "code": "打印角",
+                  "name": "自助打印复印",
+                  "outlets": "一台自助打印机",
+                  "directions": "从主入口乘电梯到 3F，经过主走廊后向左进入公共服务角。"
+                },
+                {
+                  "id": "SA-3F-amenity",
+                  "type": "amenity",
+                  "x": 37,
+                  "y": 64,
+                  "w": 24,
+                  "d": 25,
+                  "code": "饮水/卫生间",
+                  "name": "饮水与卫生间",
+                  "directions": "从主入口乘电梯到 3F，沿走廊找到中段的饮水与卫生间标识。"
+                },
+                {
+                  "id": "SA-3F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 25,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "4F",
+              "label": "4F",
+              "rooms": [
+                {
+                  "id": "SA-408",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 29,
+                  "d": 26,
+                  "code": "SA 408",
+                  "name": "研讨教室",
+                  "capacity": 60,
+                  "outlets": "靠墙有插座",
+                  "directions": "从主入口乘电梯到 4F，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "SA405",
+                  "type": "office",
+                  "x": 43,
+                  "y": 9,
+                  "w": 19,
+                  "d": 26,
+                  "code": "SA 405",
+                  "name": "教师办公室",
+                  "facultyId": "kai-morgan",
+                  "directions": "从主入口乘电梯到 4F，走到主走廊中段，办公室位于走廊上侧。"
+                },
+                {
+                  "id": "SA-4F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 9,
+                  "w": 24,
+                  "d": 26,
+                  "code": "自习区",
+                  "name": "安静自习区",
+                  "capacity": 24,
+                  "outlets": "长桌两端有墙插",
+                  "directions": "从主入口乘电梯到 4F，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "SA-4F-print",
+                  "type": "print",
+                  "x": 8,
+                  "y": 64,
+                  "w": 22,
+                  "d": 24,
+                  "code": "打印角",
+                  "name": "自助打印复印",
+                  "outlets": "一台自助打印机",
+                  "directions": "从主入口乘电梯到 4F，经过主走廊后向左进入公共服务角。"
+                },
+                {
+                  "id": "SA-4F-amenity",
+                  "type": "amenity",
+                  "x": 37,
+                  "y": 64,
+                  "w": 24,
+                  "d": 24,
+                  "code": "饮水/卫生间",
+                  "name": "饮水与卫生间",
+                  "directions": "从主入口乘电梯到 4F，沿走廊找到中段的饮水与卫生间标识。"
+                },
+                {
+                  "id": "SA-4F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 24,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "5F",
+              "label": "5F",
+              "rooms": [
+                {
+                  "id": "SA-508",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "SA 508",
+                  "name": "多媒体教室",
+                  "capacity": 68,
+                  "outlets": "后排和靠墙座位有插座",
+                  "directions": "从主入口乘电梯到 5F，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "SA-520",
+                  "type": "office",
+                  "x": 38,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "SA 520",
+                  "name": "教学办公室",
+                  "directions": "从主入口乘电梯到 5F，走到主走廊中段，办公室位于走廊上侧。"
+                },
+                {
+                  "id": "SA-5F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "自习区",
+                  "name": "窗边自习区",
+                  "capacity": 27,
+                  "outlets": "窗边双人桌配墙插",
+                  "directions": "从主入口乘电梯到 5F，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "SA-5F-print",
+                  "type": "print",
+                  "x": 8,
+                  "y": 60,
+                  "w": 22,
+                  "d": 28,
+                  "code": "打印角",
+                  "name": "自助打印复印",
+                  "outlets": "一台自助打印机",
+                  "directions": "从主入口乘电梯到 5F，经过主走廊后向左进入公共服务角。"
+                },
+                {
+                  "id": "SA-5F-amenity",
+                  "type": "amenity",
+                  "x": 37,
+                  "y": 60,
+                  "w": 24,
+                  "d": 28,
+                  "code": "饮水/卫生间",
+                  "name": "饮水与卫生间",
+                  "directions": "从主入口乘电梯到 5F，沿走廊找到中段的饮水与卫生间标识。"
+                },
+                {
+                  "id": "SA-5F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 60,
+                  "w": 24,
+                  "d": 28,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "SB",
+          "code": "SB",
+          "name": "理科楼 B",
+          "en": "Science Building B",
+          "campusId": "north",
+          "x": 73,
+          "y": 13,
+          "w": 16,
+          "d": 19,
+          "h": 12,
+          "floors": [
+            {
+              "id": "1F",
+              "label": "1F",
+              "rooms": [
+                {
+                  "id": "SB-108",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 29,
+                  "d": 26,
+                  "code": "SB 108",
+                  "name": "多媒体教室",
+                  "capacity": 36,
+                  "outlets": "后排和靠墙座位有插座",
+                  "directions": "从主入口进入，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "SB-1F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 9,
+                  "w": 24,
+                  "d": 26,
+                  "code": "自习区",
+                  "name": "窗边自习区",
+                  "capacity": 15,
+                  "outlets": "窗边双人桌配墙插",
+                  "directions": "从主入口进入，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "SB-1F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 24,
+                  "code": "入口 / 电梯",
+                  "name": "主入口与电梯",
+                  "directions": "进主入口后向右，电梯旁有楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "2F",
+              "label": "2F",
+              "rooms": [
+                {
+                  "id": "SB-208",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "SB 208",
+                  "name": "研讨教室",
+                  "capacity": 44,
+                  "outlets": "靠墙有插座",
+                  "directions": "从主入口乘电梯到 2F，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "SB-2F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "自习区",
+                  "name": "安静自习区",
+                  "capacity": 18,
+                  "outlets": "长桌两端有墙插",
+                  "directions": "从主入口乘电梯到 2F，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "SB-2F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 60,
+                  "w": 24,
+                  "d": 28,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "3F",
+              "label": "3F",
+              "rooms": [
+                {
+                  "id": "SB-308",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 26,
+                  "d": 27,
+                  "code": "SB 308",
+                  "name": "多媒体教室",
+                  "capacity": 52,
+                  "outlets": "后排和靠墙座位有插座",
+                  "directions": "从主入口乘电梯到 3F，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "SB-3F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 9,
+                  "w": 24,
+                  "d": 27,
+                  "code": "自习区",
+                  "name": "窗边自习区",
+                  "capacity": 21,
+                  "outlets": "窗边双人桌配墙插",
+                  "directions": "从主入口乘电梯到 3F，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "SB-3F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 25,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "SC-SD",
+          "code": "SC/SD",
+          "name": "理科楼 C / D",
+          "en": "Science Buildings C and D",
+          "campusId": "north",
+          "x": 70,
+          "y": 50,
+          "w": 23,
+          "d": 23,
+          "h": 11,
+          "floors": [
+            {
+              "id": "1F",
+              "label": "1F",
+              "rooms": [
+                {
+                  "id": "SC-SD-108",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 29,
+                  "d": 26,
+                  "code": "SC 108",
+                  "name": "多媒体教室",
+                  "capacity": 36,
+                  "outlets": "后排和靠墙座位有插座",
+                  "directions": "从主入口进入，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "SC-SD-1F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 9,
+                  "w": 24,
+                  "d": 26,
+                  "code": "自习区",
+                  "name": "窗边自习区",
+                  "capacity": 15,
+                  "outlets": "窗边双人桌配墙插",
+                  "directions": "从主入口进入，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "SC-SD-1F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 24,
+                  "code": "入口 / 电梯",
+                  "name": "主入口与电梯",
+                  "directions": "进主入口后向右，电梯旁有楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "2F",
+              "label": "2F",
+              "rooms": [
+                {
+                  "id": "SC-SD-208",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "SC 208",
+                  "name": "研讨教室",
+                  "capacity": 44,
+                  "outlets": "靠墙有插座",
+                  "directions": "从主入口乘电梯到 2F，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "SC-SD-2F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "自习区",
+                  "name": "安静自习区",
+                  "capacity": 18,
+                  "outlets": "长桌两端有墙插",
+                  "directions": "从主入口乘电梯到 2F，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "SC-SD-2F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 60,
+                  "w": 24,
+                  "d": 28,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BB-CB",
+          "code": "CB",
+          "name": "中心楼",
+          "en": "Central Building",
+          "campusId": "north",
+          "x": 37,
+          "y": 57,
+          "w": 26,
+          "d": 24,
+          "h": 16,
+          "floors": [
+            {
+              "id": "1F",
+              "label": "1F",
+              "rooms": [
+                {
+                  "id": "BB-CB-108",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 29,
+                  "d": 26,
+                  "code": "BB 108",
+                  "name": "多媒体教室",
+                  "capacity": 36,
+                  "outlets": "后排和靠墙座位有插座",
+                  "directions": "从主入口进入，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "BB-CB-1F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 9,
+                  "w": 24,
+                  "d": 26,
+                  "code": "自习区",
+                  "name": "窗边自习区",
+                  "capacity": 15,
+                  "outlets": "窗边双人桌配墙插",
+                  "directions": "从主入口进入，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "BB-CB-1F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 24,
+                  "code": "入口 / 电梯",
+                  "name": "主入口与电梯",
+                  "directions": "进主入口后向右，电梯旁有楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "2F",
+              "label": "2F",
+              "rooms": [
+                {
+                  "id": "BB-CB-208",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "BB 208",
+                  "name": "研讨教室",
+                  "capacity": 44,
+                  "outlets": "靠墙有插座",
+                  "directions": "从主入口乘电梯到 2F，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "BB-CB-2F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "自习区",
+                  "name": "安静自习区",
+                  "capacity": 18,
+                  "outlets": "长桌两端有墙插",
+                  "directions": "从主入口乘电梯到 2F，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "BB-CB-2F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 60,
+                  "w": 24,
+                  "d": 28,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "3F",
+              "label": "3F",
+              "rooms": [
+                {
+                  "id": "BB-CB-308",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 26,
+                  "d": 27,
+                  "code": "BB 308",
+                  "name": "多媒体教室",
+                  "capacity": 52,
+                  "outlets": "后排和靠墙座位有插座",
+                  "directions": "从主入口乘电梯到 3F，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "BB-CB-3F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 9,
+                  "w": 24,
+                  "d": 27,
+                  "code": "自习区",
+                  "name": "窗边自习区",
+                  "capacity": 21,
+                  "outlets": "窗边双人桌配墙插",
+                  "directions": "从主入口乘电梯到 3F，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "BB-CB-3F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 25,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            }
+          ],
+          "aliases": [
+            "图书馆",
+            "BB/CB",
+            "Library"
+          ]
+        },
+        {
+          "id": "ADMIN",
+          "code": "服务",
+          "name": "学生服务示意点",
+          "en": "Student services (demo marker)",
+          "campusId": "north",
+          "x": 8,
+          "y": 57,
+          "w": 20,
+          "d": 17,
+          "h": 9,
+          "floors": [
+            {
+              "id": "1F",
+              "label": "1F",
+              "rooms": [
+                {
+                  "id": "ADMIN-108",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 29,
+                  "d": 26,
+                  "code": "ADM 108",
+                  "name": "多媒体教室",
+                  "capacity": 36,
+                  "outlets": "后排和靠墙座位有插座",
+                  "directions": "从主入口进入，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "ADMIN-1F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 9,
+                  "w": 24,
+                  "d": 26,
+                  "code": "自习区",
+                  "name": "窗边自习区",
+                  "capacity": 15,
+                  "outlets": "窗边双人桌配墙插",
+                  "directions": "从主入口进入，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "ADMIN-1F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 24,
+                  "code": "入口 / 电梯",
+                  "name": "主入口与电梯",
+                  "directions": "进主入口后向右，电梯旁有楼梯。"
+                }
+              ]
+            }
+          ],
+          "virtual": true
+        }
+      ],
+      "aliases": [
+        "园区中",
+        "原北校区"
+      ]
+    },
+    {
+      "id": "south",
+      "label": "工业园区 · 南校区",
+      "shortLabel": "南校区",
+      "buildings": [
+        {
+          "id": "BS",
+          "code": "BS",
+          "name": "西浦国际商学院",
+          "en": "International Business School Suzhou",
+          "campusId": "south",
+          "x": 17,
+          "y": 15,
+          "w": 28,
+          "d": 24,
+          "h": 16,
+          "floors": [
+            {
+              "id": "B1",
+              "label": "B1",
+              "rooms": [
+                {
+                  "id": "BS-B108",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 26,
+                  "d": 27,
+                  "code": "BS B108",
+                  "name": "研讨教室",
+                  "capacity": 28,
+                  "outlets": "靠墙有插座",
+                  "directions": "从主入口乘电梯到 B1，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "BS-B120",
+                  "type": "office",
+                  "x": 40,
+                  "y": 9,
+                  "w": 22,
+                  "d": 27,
+                  "code": "BS B120",
+                  "name": "教学办公室",
+                  "directions": "从主入口乘电梯到 B1，走到主走廊中段，办公室位于走廊上侧。"
+                },
+                {
+                  "id": "BS-B1-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 9,
+                  "w": 24,
+                  "d": 27,
+                  "code": "自习区",
+                  "name": "安静自习区",
+                  "capacity": 12,
+                  "outlets": "长桌两端有墙插",
+                  "directions": "从主入口乘电梯到 B1，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "BS-B1-print",
+                  "type": "print",
+                  "x": 8,
+                  "y": 64,
+                  "w": 22,
+                  "d": 25,
+                  "code": "打印角",
+                  "name": "自助打印复印",
+                  "outlets": "一台自助打印机",
+                  "directions": "从主入口乘电梯到 B1，经过主走廊后向左进入公共服务角。"
+                },
+                {
+                  "id": "BS-B1-amenity",
+                  "type": "amenity",
+                  "x": 37,
+                  "y": 64,
+                  "w": 24,
+                  "d": 25,
+                  "code": "饮水/卫生间",
+                  "name": "饮水与卫生间",
+                  "directions": "从主入口乘电梯到 B1，沿走廊找到中段的饮水与卫生间标识。"
+                },
+                {
+                  "id": "BS-B1-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 25,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "1F",
+              "label": "1F",
+              "rooms": [
+                {
+                  "id": "BS-108",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 29,
+                  "d": 26,
+                  "code": "BS 108",
+                  "name": "多媒体教室",
+                  "capacity": 36,
+                  "outlets": "后排和靠墙座位有插座",
+                  "directions": "从主入口进入，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "BS-120",
+                  "type": "office",
+                  "x": 43,
+                  "y": 9,
+                  "w": 19,
+                  "d": 26,
+                  "code": "BS 120",
+                  "name": "教学办公室",
+                  "directions": "从主入口进入，走到主走廊中段，办公室位于走廊上侧。"
+                },
+                {
+                  "id": "BS-1F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 9,
+                  "w": 24,
+                  "d": 26,
+                  "code": "自习区",
+                  "name": "窗边自习区",
+                  "capacity": 15,
+                  "outlets": "窗边双人桌配墙插",
+                  "directions": "从主入口进入，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "BS-1F-print",
+                  "type": "print",
+                  "x": 8,
+                  "y": 64,
+                  "w": 22,
+                  "d": 24,
+                  "code": "打印角",
+                  "name": "自助打印复印",
+                  "outlets": "一台自助打印机",
+                  "directions": "从主入口进入，经过主走廊后向左进入公共服务角。"
+                },
+                {
+                  "id": "BS-1F-amenity",
+                  "type": "amenity",
+                  "x": 37,
+                  "y": 64,
+                  "w": 24,
+                  "d": 24,
+                  "code": "饮水/卫生间",
+                  "name": "饮水与卫生间",
+                  "directions": "从主入口进入，沿走廊找到中段的饮水与卫生间标识。"
+                },
+                {
+                  "id": "BS-1F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 24,
+                  "code": "入口 / 电梯",
+                  "name": "主入口与电梯",
+                  "directions": "进主入口后向右，电梯旁有楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "2F",
+              "label": "2F",
+              "rooms": [
+                {
+                  "id": "BS-208",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "BS 208",
+                  "name": "研讨教室",
+                  "capacity": 44,
+                  "outlets": "靠墙有插座",
+                  "directions": "从主入口乘电梯到 2F，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "BS-220",
+                  "type": "office",
+                  "x": 38,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "BS 220",
+                  "name": "教学办公室",
+                  "directions": "从主入口乘电梯到 2F，走到主走廊中段，办公室位于走廊上侧。"
+                },
+                {
+                  "id": "BS-2F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "自习区",
+                  "name": "安静自习区",
+                  "capacity": 18,
+                  "outlets": "长桌两端有墙插",
+                  "directions": "从主入口乘电梯到 2F，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "BS-2F-print",
+                  "type": "print",
+                  "x": 8,
+                  "y": 60,
+                  "w": 22,
+                  "d": 28,
+                  "code": "打印角",
+                  "name": "自助打印复印",
+                  "outlets": "一台自助打印机",
+                  "directions": "从主入口乘电梯到 2F，经过主走廊后向左进入公共服务角。"
+                },
+                {
+                  "id": "BS-2F-amenity",
+                  "type": "amenity",
+                  "x": 37,
+                  "y": 60,
+                  "w": 24,
+                  "d": 28,
+                  "code": "饮水/卫生间",
+                  "name": "饮水与卫生间",
+                  "directions": "从主入口乘电梯到 2F，沿走廊找到中段的饮水与卫生间标识。"
+                },
+                {
+                  "id": "BS-2F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 60,
+                  "w": 24,
+                  "d": 28,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "3F",
+              "label": "3F",
+              "rooms": [
+                {
+                  "id": "BS-308",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 26,
+                  "d": 27,
+                  "code": "BS 308",
+                  "name": "多媒体教室",
+                  "capacity": 52,
+                  "outlets": "后排和靠墙座位有插座",
+                  "directions": "从主入口乘电梯到 3F，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "BS-320",
+                  "type": "office",
+                  "x": 40,
+                  "y": 9,
+                  "w": 22,
+                  "d": 27,
+                  "code": "BS 320",
+                  "name": "教学办公室",
+                  "directions": "从主入口乘电梯到 3F，走到主走廊中段，办公室位于走廊上侧。"
+                },
+                {
+                  "id": "BS-3F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 9,
+                  "w": 24,
+                  "d": 27,
+                  "code": "自习区",
+                  "name": "窗边自习区",
+                  "capacity": 21,
+                  "outlets": "窗边双人桌配墙插",
+                  "directions": "从主入口乘电梯到 3F，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "BS-3F-print",
+                  "type": "print",
+                  "x": 8,
+                  "y": 64,
+                  "w": 22,
+                  "d": 25,
+                  "code": "打印角",
+                  "name": "自助打印复印",
+                  "outlets": "一台自助打印机",
+                  "directions": "从主入口乘电梯到 3F，经过主走廊后向左进入公共服务角。"
+                },
+                {
+                  "id": "BS-3F-amenity",
+                  "type": "amenity",
+                  "x": 37,
+                  "y": 64,
+                  "w": 24,
+                  "d": 25,
+                  "code": "饮水/卫生间",
+                  "name": "饮水与卫生间",
+                  "directions": "从主入口乘电梯到 3F，沿走廊找到中段的饮水与卫生间标识。"
+                },
+                {
+                  "id": "BS-3F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 25,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "4F",
+              "label": "4F",
+              "rooms": [
+                {
+                  "id": "BS-408",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 29,
+                  "d": 26,
+                  "code": "BS 408",
+                  "name": "研讨教室",
+                  "capacity": 60,
+                  "outlets": "靠墙有插座",
+                  "directions": "从主入口乘电梯到 4F，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "BS412",
+                  "type": "office",
+                  "x": 43,
+                  "y": 9,
+                  "w": 19,
+                  "d": 26,
+                  "code": "BS 412",
+                  "name": "教师办公室",
+                  "facultyId": "sarah-lin",
+                  "directions": "从主入口乘电梯到 4F，走到主走廊中段，办公室位于走廊上侧。"
+                },
+                {
+                  "id": "BS-4F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 9,
+                  "w": 24,
+                  "d": 26,
+                  "code": "自习区",
+                  "name": "安静自习区",
+                  "capacity": 24,
+                  "outlets": "长桌两端有墙插",
+                  "directions": "从主入口乘电梯到 4F，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "BS-4F-print",
+                  "type": "print",
+                  "x": 8,
+                  "y": 64,
+                  "w": 22,
+                  "d": 24,
+                  "code": "打印角",
+                  "name": "自助打印复印",
+                  "outlets": "一台自助打印机",
+                  "directions": "从主入口乘电梯到 4F，经过主走廊后向左进入公共服务角。"
+                },
+                {
+                  "id": "BS-4F-amenity",
+                  "type": "amenity",
+                  "x": 37,
+                  "y": 64,
+                  "w": 24,
+                  "d": 24,
+                  "code": "饮水/卫生间",
+                  "name": "饮水与卫生间",
+                  "directions": "从主入口乘电梯到 4F，沿走廊找到中段的饮水与卫生间标识。"
+                },
+                {
+                  "id": "BS-4F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 24,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "5F",
+              "label": "5F",
+              "rooms": [
+                {
+                  "id": "BS-508",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "BS 508",
+                  "name": "多媒体教室",
+                  "capacity": 68,
+                  "outlets": "后排和靠墙座位有插座",
+                  "directions": "从主入口乘电梯到 5F，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "BS-520",
+                  "type": "office",
+                  "x": 38,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "BS 520",
+                  "name": "教学办公室",
+                  "directions": "从主入口乘电梯到 5F，走到主走廊中段，办公室位于走廊上侧。"
+                },
+                {
+                  "id": "BS-5F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "自习区",
+                  "name": "窗边自习区",
+                  "capacity": 27,
+                  "outlets": "窗边双人桌配墙插",
+                  "directions": "从主入口乘电梯到 5F，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "BS-5F-print",
+                  "type": "print",
+                  "x": 8,
+                  "y": 60,
+                  "w": 22,
+                  "d": 28,
+                  "code": "打印角",
+                  "name": "自助打印复印",
+                  "outlets": "一台自助打印机",
+                  "directions": "从主入口乘电梯到 5F，经过主走廊后向左进入公共服务角。"
+                },
+                {
+                  "id": "BS-5F-amenity",
+                  "type": "amenity",
+                  "x": 37,
+                  "y": 60,
+                  "w": 24,
+                  "d": 28,
+                  "code": "饮水/卫生间",
+                  "name": "饮水与卫生间",
+                  "directions": "从主入口乘电梯到 5F，沿走廊找到中段的饮水与卫生间标识。"
+                },
+                {
+                  "id": "BS-5F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 60,
+                  "w": 24,
+                  "d": 28,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "HS-IR",
+          "code": "HS/IR",
+          "name": "人文社科楼 / 国际科研中心",
+          "en": "Humanities and Social Sciences Building / International Research Centre",
+          "campusId": "south",
+          "x": 56,
+          "y": 18,
+          "w": 26,
+          "d": 24,
+          "h": 13,
+          "floors": [
+            {
+              "id": "1F",
+              "label": "1F",
+              "rooms": [
+                {
+                  "id": "HS-IR-108",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 29,
+                  "d": 26,
+                  "code": "HS 108",
+                  "name": "多媒体教室",
+                  "capacity": 36,
+                  "outlets": "后排和靠墙座位有插座",
+                  "directions": "从主入口进入，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "HS-IR-1F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 9,
+                  "w": 24,
+                  "d": 26,
+                  "code": "自习区",
+                  "name": "窗边自习区",
+                  "capacity": 15,
+                  "outlets": "窗边双人桌配墙插",
+                  "directions": "从主入口进入，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "HS-IR-1F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 24,
+                  "code": "入口 / 电梯",
+                  "name": "主入口与电梯",
+                  "directions": "进主入口后向右，电梯旁有楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "2F",
+              "label": "2F",
+              "rooms": [
+                {
+                  "id": "HS-IR-208",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "HS 208",
+                  "name": "研讨教室",
+                  "capacity": 44,
+                  "outlets": "靠墙有插座",
+                  "directions": "从主入口乘电梯到 2F，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "HS221",
+                  "type": "office",
+                  "x": 38,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "HS 221",
+                  "name": "教师办公室",
+                  "facultyId": "nora-patel",
+                  "directions": "从主入口乘电梯到 2F，走到主走廊中段，办公室位于走廊上侧。"
+                },
+                {
+                  "id": "HS-IR-2F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 60,
+                  "w": 24,
+                  "d": 28,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "3F",
+              "label": "3F",
+              "rooms": [
+                {
+                  "id": "HS-IR-308",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 26,
+                  "d": 27,
+                  "code": "HS 308",
+                  "name": "多媒体教室",
+                  "capacity": 52,
+                  "outlets": "后排和靠墙座位有插座",
+                  "directions": "从主入口乘电梯到 3F，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "HS-IR-3F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 9,
+                  "w": 24,
+                  "d": 27,
+                  "code": "自习区",
+                  "name": "窗边自习区",
+                  "capacity": 21,
+                  "outlets": "窗边双人桌配墙插",
+                  "directions": "从主入口乘电梯到 3F，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "HS-IR-3F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 25,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ES",
+          "code": "ES",
+          "name": "新兴科学楼",
+          "en": "Emerging and Interdisciplinary Science Building",
+          "campusId": "south",
+          "x": 36,
+          "y": 56,
+          "w": 32,
+          "d": 22,
+          "h": 11,
+          "floors": [
+            {
+              "id": "1F",
+              "label": "1F",
+              "rooms": [
+                {
+                  "id": "ES-108",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 29,
+                  "d": 26,
+                  "code": "ES 108",
+                  "name": "多媒体教室",
+                  "capacity": 36,
+                  "outlets": "后排和靠墙座位有插座",
+                  "directions": "从主入口进入，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "ES-1F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 9,
+                  "w": 24,
+                  "d": 26,
+                  "code": "自习区",
+                  "name": "窗边自习区",
+                  "capacity": 15,
+                  "outlets": "窗边双人桌配墙插",
+                  "directions": "从主入口进入，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "ES-1F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 24,
+                  "code": "入口 / 电梯",
+                  "name": "主入口与电梯",
+                  "directions": "进主入口后向右，电梯旁有楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "2F",
+              "label": "2F",
+              "rooms": [
+                {
+                  "id": "ES-208",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "ES 208",
+                  "name": "研讨教室",
+                  "capacity": 44,
+                  "outlets": "靠墙有插座",
+                  "directions": "从主入口乘电梯到 2F，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "ES-2F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "自习区",
+                  "name": "安静自习区",
+                  "capacity": 18,
+                  "outlets": "长桌两端有墙插",
+                  "directions": "从主入口乘电梯到 2F，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "ES-2F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 60,
+                  "w": 24,
+                  "d": 28,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "3F",
+              "label": "3F",
+              "rooms": [
+                {
+                  "id": "ES-308",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 26,
+                  "d": 27,
+                  "code": "ES 308",
+                  "name": "多媒体教室",
+                  "capacity": 52,
+                  "outlets": "后排和靠墙座位有插座",
+                  "directions": "从主入口乘电梯到 3F，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "ES-3F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 9,
+                  "w": 24,
+                  "d": 27,
+                  "code": "自习区",
+                  "name": "窗边自习区",
+                  "capacity": 21,
+                  "outlets": "窗边双人桌配墙插",
+                  "directions": "从主入口乘电梯到 3F，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "ES-3F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 25,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sip-north",
+      "label": "工业园区 · 北校区",
+      "shortLabel": "北校区",
+      "buildings": [
+        {
+          "id": "LS",
+          "code": "LS",
+          "name": "生命科学楼",
+          "en": "Life Sciences Building",
+          "campusId": "sip-north",
+          "x": 31,
+          "y": 30,
+          "w": 38,
+          "d": 33,
+          "h": 15,
+          "floors": [
+            {
+              "id": "1F",
+              "label": "1F",
+              "rooms": [
+                {
+                  "id": "LS-1F-display",
+                  "type": "classroom",
+                  "code": "教学区示意",
+                  "name": "教学区示意",
+                  "x": 8,
+                  "y": 12,
+                  "w": 34,
+                  "d": 28,
+                  "directions": "此区域仅用于演示楼层切换与词条联动。"
+                },
+                {
+                  "id": "LS-1F-access",
+                  "type": "access",
+                  "code": "入口示意",
+                  "name": "入口示意",
+                  "x": 58,
+                  "y": 60,
+                  "w": 31,
+                  "d": 26,
+                  "directions": "实际入口与可达路线请查看校方地图。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taicang",
+      "label": "西浦创业家学院 · 太仓",
+      "shortLabel": "太仓校区",
+      "buildings": [
+        {
+          "id": "TC-CORE",
+          "code": "TC",
+          "name": "太仓核心教学环楼",
+          "en": "Taicang Learning Ring",
+          "campusId": "taicang",
+          "x": 14,
+          "y": 14,
+          "w": 48,
+          "d": 36,
+          "h": 16,
+          "floors": [
+            {
+              "id": "1F",
+              "label": "1F",
+              "rooms": [
+                {
+                  "id": "TC-CORE-108",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 29,
+                  "d": 26,
+                  "code": "TC 108",
+                  "name": "多媒体教室",
+                  "capacity": 36,
+                  "outlets": "后排和靠墙座位有插座",
+                  "directions": "从主入口进入，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "TC-CORE-1F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 9,
+                  "w": 24,
+                  "d": 26,
+                  "code": "自习区",
+                  "name": "窗边自习区",
+                  "capacity": 15,
+                  "outlets": "窗边双人桌配墙插",
+                  "directions": "从主入口进入，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "TC-CORE-1F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 24,
+                  "code": "入口 / 电梯",
+                  "name": "主入口与电梯",
+                  "directions": "进主入口后向右，电梯旁有楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "2F",
+              "label": "2F",
+              "rooms": [
+                {
+                  "id": "TC-CORE-208",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "TC 208",
+                  "name": "研讨教室",
+                  "capacity": 44,
+                  "outlets": "靠墙有插座",
+                  "directions": "从主入口乘电梯到 2F，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "TC-CORE-2F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "自习区",
+                  "name": "安静自习区",
+                  "capacity": 18,
+                  "outlets": "长桌两端有墙插",
+                  "directions": "从主入口乘电梯到 2F，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "TC-CORE-2F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 60,
+                  "w": 24,
+                  "d": 28,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "3F",
+              "label": "3F",
+              "rooms": [
+                {
+                  "id": "TC-CORE-308",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 26,
+                  "d": 27,
+                  "code": "TC 308",
+                  "name": "多媒体教室",
+                  "capacity": 52,
+                  "outlets": "后排和靠墙座位有插座",
+                  "directions": "从主入口乘电梯到 3F，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "TC318",
+                  "type": "office",
+                  "x": 40,
+                  "y": 9,
+                  "w": 22,
+                  "d": 27,
+                  "code": "TC 318",
+                  "name": "教师办公室",
+                  "facultyId": "linus-park",
+                  "directions": "从主入口乘电梯到 3F，走到主走廊中段，办公室位于走廊上侧。"
+                },
+                {
+                  "id": "TC-CORE-3F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 25,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "4F",
+              "label": "4F",
+              "rooms": [
+                {
+                  "id": "TC-CORE-408",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 29,
+                  "d": 26,
+                  "code": "TC 408",
+                  "name": "研讨教室",
+                  "capacity": 60,
+                  "outlets": "靠墙有插座",
+                  "directions": "从主入口乘电梯到 4F，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "TC-CORE-4F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 9,
+                  "w": 24,
+                  "d": 26,
+                  "code": "自习区",
+                  "name": "安静自习区",
+                  "capacity": 24,
+                  "outlets": "长桌两端有墙插",
+                  "directions": "从主入口乘电梯到 4F，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "TC-CORE-4F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 24,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "TC-LIB",
+          "code": "TL",
+          "name": "太仓图书馆",
+          "en": "Taicang Library",
+          "campusId": "taicang",
+          "x": 54,
+          "y": 57,
+          "w": 31,
+          "d": 22,
+          "h": 13,
+          "floors": [
+            {
+              "id": "1F",
+              "label": "1F",
+              "rooms": [
+                {
+                  "id": "TC-LIB-108",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 29,
+                  "d": 26,
+                  "code": "TL 108",
+                  "name": "多媒体教室",
+                  "capacity": 36,
+                  "outlets": "后排和靠墙座位有插座",
+                  "directions": "从主入口进入，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "TC-LIB-1F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 9,
+                  "w": 24,
+                  "d": 26,
+                  "code": "自习区",
+                  "name": "窗边自习区",
+                  "capacity": 15,
+                  "outlets": "窗边双人桌配墙插",
+                  "directions": "从主入口进入，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "TC-LIB-1F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 24,
+                  "code": "入口 / 电梯",
+                  "name": "主入口与电梯",
+                  "directions": "进主入口后向右，电梯旁有楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "2F",
+              "label": "2F",
+              "rooms": [
+                {
+                  "id": "TC-LIB-208",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "TL 208",
+                  "name": "研讨教室",
+                  "capacity": 44,
+                  "outlets": "靠墙有插座",
+                  "directions": "从主入口乘电梯到 2F，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "TC-LIB-2F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 12,
+                  "w": 24,
+                  "d": 23,
+                  "code": "自习区",
+                  "name": "安静自习区",
+                  "capacity": 18,
+                  "outlets": "长桌两端有墙插",
+                  "directions": "从主入口乘电梯到 2F，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "TC-LIB-2F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 60,
+                  "w": 24,
+                  "d": 28,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            },
+            {
+              "id": "3F",
+              "label": "3F",
+              "rooms": [
+                {
+                  "id": "TC-LIB-308",
+                  "type": "classroom",
+                  "x": 8,
+                  "y": 9,
+                  "w": 26,
+                  "d": 27,
+                  "code": "TL 308",
+                  "name": "多媒体教室",
+                  "capacity": 52,
+                  "outlets": "后排和靠墙座位有插座",
+                  "directions": "从主入口乘电梯到 3F，沿主走廊往左，找标有教室编号的门。"
+                },
+                {
+                  "id": "TC-LIB-3F-study",
+                  "type": "study",
+                  "x": 68,
+                  "y": 9,
+                  "w": 24,
+                  "d": 27,
+                  "code": "自习区",
+                  "name": "窗边自习区",
+                  "capacity": 21,
+                  "outlets": "窗边双人桌配墙插",
+                  "directions": "从主入口乘电梯到 3F，向走廊右端直行，进自习区后可在窗边找座位。"
+                },
+                {
+                  "id": "TC-LIB-3F-access",
+                  "type": "access",
+                  "x": 68,
+                  "y": 64,
+                  "w": 24,
+                  "d": 25,
+                  "code": "电梯厅",
+                  "name": "电梯与楼梯",
+                  "directions": "在本层走廊右端可找到电梯和楼梯。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "faculty": [
+    {
+      "id": "alex-chen",
+      "name": "Dr. Alex Chen",
+      "zh": "陈昱晨",
+      "role": "Module Leader",
+      "school": "数学物理学院 · 数学方向",
+      "abbr": "SMP",
+      "courses": [
+        "MTH101",
+        "MTH102"
+      ],
+      "office": {
+        "campusId": "north",
+        "buildingId": "FB",
+        "floorId": "4F",
+        "roomId": "FB456",
+        "code": "FB 456"
+      },
+      "hours": "Tue 14:00–16:00",
+      "booking": "需提前邮件预约",
+      "email": "alex.chen@xjtlu.example",
+      "term": "2026–27 S1 · 模拟核验学期"
+    },
+    {
+      "id": "mia-wu",
+      "name": "Dr. Mia Wu",
+      "zh": "吴米娅",
+      "role": "Lecturer",
+      "school": "数学物理学院 · 应用数学方向",
+      "abbr": "SMP",
+      "courses": [
+        "MTH103"
+      ],
+      "office": {
+        "campusId": "north",
+        "buildingId": "FB",
+        "floorId": "3F",
+        "roomId": "FB352",
+        "code": "FB 352"
+      },
+      "hours": "Wed 11:00–12:00",
+      "booking": "Drop-in 免预约",
+      "email": "mia.wu@xjtlu.example",
+      "term": "2026–27 S1 · 模拟核验学期"
+    },
+    {
+      "id": "sam-taylor",
+      "name": "Dr. Sam Taylor",
+      "role": "Module Leader",
+      "school": "英语语言中心 · 学术英语方向",
+      "abbr": "ELC",
+      "courses": [
+        "EAP033",
+        "EAP035"
+      ],
+      "office": {
+        "campusId": "north",
+        "buildingId": "FB",
+        "floorId": "5F",
+        "roomId": "FB512",
+        "code": "FB 512"
+      },
+      "hours": "Thu 10:00–12:00",
+      "booking": "Drop-in 免预约",
+      "email": "sam.taylor@xjtlu.example",
+      "term": "2026–27 S1 · 模拟核验学期"
+    },
+    {
+      "id": "julia-gu",
+      "name": "Dr. Julia Gu",
+      "zh": "顾佳宁",
+      "role": "Module Leader",
+      "school": "人工智能与先进技术学院 · 计算机方向",
+      "abbr": "SAT",
+      "courses": [
+        "CPT106",
+        "CPT111"
+      ],
+      "office": {
+        "campusId": "north",
+        "buildingId": "SA",
+        "floorId": "2F",
+        "roomId": "SA236",
+        "code": "SA 236"
+      },
+      "hours": "Thu 13:30–15:00",
+      "booking": "需提前邮件预约",
+      "email": "julia.gu@xjtlu.example",
+      "term": "2026–27 S1 · 模拟核验学期"
+    },
+    {
+      "id": "kai-morgan",
+      "name": "Dr. Kai Morgan",
+      "role": "Lecturer",
+      "school": "人工智能与先进技术学院 · 电子工程方向",
+      "abbr": "SAT",
+      "courses": [
+        "EEE101",
+        "EEE103"
+      ],
+      "office": {
+        "campusId": "north",
+        "buildingId": "SA",
+        "floorId": "4F",
+        "roomId": "SA405",
+        "code": "SA 405"
+      },
+      "hours": "Mon 15:00–16:00",
+      "booking": "需提前邮件预约",
+      "email": "kai.morgan@xjtlu.example",
+      "term": "2026–27 S1 · 模拟核验学期"
+    },
+    {
+      "id": "sarah-lin",
+      "name": "Prof. Sarah Lin",
+      "zh": "林莎拉",
+      "role": "Module Leader",
+      "school": "西浦国际商学院 · 会计与商业方向",
+      "abbr": "IBSS",
+      "courses": [
+        "ACC101",
+        "BUS105"
+      ],
+      "office": {
+        "campusId": "south",
+        "buildingId": "BS",
+        "floorId": "4F",
+        "roomId": "BS412",
+        "code": "BS 412"
+      },
+      "hours": "Fri 10:00–11:30",
+      "booking": "Drop-in 免预约",
+      "email": "sarah.lin@xjtlu.example",
+      "term": "2026–27 S1 · 模拟核验学期"
+    },
+    {
+      "id": "nora-patel",
+      "name": "Dr. Nora Patel",
+      "role": "Lecturer",
+      "school": "人文社科学院 · 传播与国际关系方向",
+      "abbr": "HSS",
+      "courses": [
+        "COM101",
+        "IR101"
+      ],
+      "office": {
+        "campusId": "south",
+        "buildingId": "HS-IR",
+        "floorId": "2F",
+        "roomId": "HS221",
+        "code": "HS 221"
+      },
+      "hours": "Tue 10:00–11:30",
+      "booking": "需提前邮件预约",
+      "email": "nora.patel@xjtlu.example",
+      "term": "2026–27 S1 · 模拟核验学期"
+    },
+    {
+      "id": "linus-park",
+      "name": "Dr. Linus Park",
+      "zh": "朴林佑",
+      "role": "Lecturer",
+      "school": "西浦创业家学院（太仓）· 智能制造方向",
+      "abbr": "XEC",
+      "courses": [
+        "CPT108",
+        "EEE104"
+      ],
+      "office": {
+        "campusId": "taicang",
+        "buildingId": "TC-CORE",
+        "floorId": "3F",
+        "roomId": "TC318",
+        "code": "TC 318"
+      },
+      "hours": "Wed 14:30–16:00",
+      "booking": "需提前邮件预约",
+      "email": "linus.park@xjtlu.example",
+      "term": "2026–27 S1 · 模拟核验学期"
+    }
+  ],
+  "facilityTypes": [
+    {
+      "id": "all",
+      "label": "全部"
+    },
+    {
+      "id": "classroom",
+      "label": "教室"
+    },
+    {
+      "id": "office",
+      "label": "教师办公室"
+    },
+    {
+      "id": "study",
+      "label": "自习与插座"
+    },
+    {
+      "id": "print",
+      "label": "打印复印"
+    },
+    {
+      "id": "amenity",
+      "label": "饮水/卫生间"
+    },
+    {
+      "id": "access",
+      "label": "电梯与出入口"
+    }
+  ],
+  "reviewTags": [
+    "插座充足",
+    "空调偏冷建议带外套",
+    "课间电梯排队久",
+    "有安静自习位",
+    "教学区 Wi-Fi 稳",
+    "打印方便",
+    "动线清楚"
+  ],
+  "seedReviews": [
+    {
+      "id": "fb-01",
+      "buildingId": "FB",
+      "floorId": "3F",
+      "place": "FB 3F 窗边自习区",
+      "author": "2026级新生",
+      "rating": 5,
+      "text": "早上第一节没课时靠窗桌好找座，记得先看桌下那面墙有没有插口。小组讨论建议去别的楼层。",
+      "date": "2026-11-18",
+      "tags": [
+        "插座充足",
+        "有安静自习位"
+      ],
+      "useful": 32
+    },
+    {
+      "id": "fb-02",
+      "buildingId": "FB",
+      "floorId": "4F",
+      "place": "FB 4F 研讨教室",
+      "author": "2025级学姐",
+      "rating": 4,
+      "text": "后排靠墙有电源。空调风口正下方座位偏冷，坐满一节课最好带件薄外套。",
+      "date": "2026-11-27",
+      "tags": [
+        "插座充足",
+        "空调偏冷建议带外套"
+      ],
+      "useful": 27
+    },
+    {
+      "id": "fb-03",
+      "buildingId": "FB",
+      "floorId": "1F",
+      "place": "FB 1F 主入口与电梯",
+      "author": "2024级学长",
+      "rating": 3,
+      "text": "整点下课电梯容易排队。如果只上一两层，可以先看一下旁边的楼梯。",
+      "date": "2026-12-01",
+      "tags": [
+        "课间电梯排队久"
+      ],
+      "useful": 24
+    },
+    {
+      "id": "fb-04",
+      "buildingId": "FB",
+      "floorId": "2F",
+      "place": "FB 2F 自助打印复印",
+      "author": "2026级新生",
+      "rating": 4,
+      "text": "打印前把文件转成 PDF，双面设置要在提交前检查。下课铃响后等一会儿，人会少些。",
+      "date": "2026-11-15",
+      "tags": [
+        "打印方便"
+      ],
+      "useful": 18
+    },
+    {
+      "id": "fb-05",
+      "buildingId": "FB",
+      "floorId": "5F",
+      "place": "FB 5F 窗边自习区",
+      "author": "2025级学长",
+      "rating": 5,
+      "text": "靠走廊的座位偶尔有人经过，窗边更安静。在线课程资料加载正常。",
+      "date": "2026-12-03",
+      "tags": [
+        "有安静自习位",
+        "教学区 Wi-Fi 稳"
+      ],
+      "useful": 15
+    },
+    {
+      "id": "sa-01",
+      "buildingId": "SA",
+      "floorId": "2F",
+      "place": "SA 2F 教师办公室走廊",
+      "author": "2026级新生",
+      "rating": 4,
+      "text": "门牌沿走廊编号排列，先核对房号再敲门。拜访前发个简短邮件约时间会更稳妥。",
+      "date": "2026-11-22",
+      "tags": [
+        "动线清楚"
+      ],
+      "useful": 25
+    },
+    {
+      "id": "sa-02",
+      "buildingId": "SA",
+      "floorId": "3F",
+      "place": "SA 3F 窗边自习区",
+      "author": "2025级学姐",
+      "rating": 5,
+      "text": "靠窗的小桌适合安静做题，插座在墙边。讨论请轻声，隔壁教室有时在上课。",
+      "date": "2026-11-12",
+      "tags": [
+        "插座充足",
+        "有安静自习位"
+      ],
+      "useful": 22
+    },
+    {
+      "id": "sa-03",
+      "buildingId": "SA",
+      "floorId": "4F",
+      "place": "SA 4F 研讨教室",
+      "author": "2026级新生",
+      "rating": 4,
+      "text": "联网做题很方便。坐中间位置前先看看充电线够不够长，插座主要在教室两侧。",
+      "date": "2026-12-03",
+      "tags": [
+        "教学区 Wi-Fi 稳",
+        "插座充足"
+      ],
+      "useful": 15
+    },
+    {
+      "id": "sa-04",
+      "buildingId": "SA",
+      "floorId": "1F",
+      "place": "SA 1F 主入口与电梯",
+      "author": "2024级学长",
+      "rating": 3,
+      "text": "两节大课之间电梯队会挤到门边，早点进楼或者走楼梯更省时间。",
+      "date": "2026-11-29",
+      "tags": [
+        "课间电梯排队久"
+      ],
+      "useful": 13
+    },
+    {
+      "id": "sa-05",
+      "buildingId": "SA",
+      "floorId": "B1",
+      "place": "SA B1 自助打印复印",
+      "author": "2025级学长",
+      "rating": 4,
+      "text": "打印不着急的话可以避开要交实验课报告的时间。先确认单面和双面，免得重复排队。",
+      "date": "2026-11-26",
+      "tags": [
+        "打印方便"
+      ],
+      "useful": 10
+    },
+    {
+      "id": "bs-01",
+      "buildingId": "BS",
+      "floorId": "3F",
+      "place": "BS 3F 窗边自习区",
+      "author": "2026级新生",
+      "rating": 5,
+      "text": "靠里那排单人桌写作业很舒服。早一点到更有机会找到带插座的位子。",
+      "date": "2026-12-02",
+      "tags": [
+        "插座充足",
+        "有安静自习位"
+      ],
+      "useful": 26
+    },
+    {
+      "id": "bs-02",
+      "buildingId": "BS",
+      "floorId": "4F",
+      "place": "BS 4F 研讨教室",
+      "author": "2025级学姐",
+      "rating": 4,
+      "text": "早上的第一节课室内风有点凉。小组分享前用校园网先把演示文件下载到本地。",
+      "date": "2026-11-20",
+      "tags": [
+        "空调偏冷建议带外套",
+        "教学区 Wi-Fi 稳"
+      ],
+      "useful": 20
+    },
+    {
+      "id": "bs-03",
+      "buildingId": "BS",
+      "floorId": "1F",
+      "place": "BS 1F 主入口与电梯",
+      "author": "2024级学长",
+      "rating": 3,
+      "text": "上课前人多，看清两边标识再选楼梯或电梯。等朋友不要堵在入口正中间。",
+      "date": "2026-11-28",
+      "tags": [
+        "课间电梯排队久",
+        "动线清楚"
+      ],
+      "useful": 17
+    },
+    {
+      "id": "bs-04",
+      "buildingId": "BS",
+      "floorId": "2F",
+      "place": "BS 2F 自助打印复印",
+      "author": "2026级新生",
+      "rating": 4,
+      "text": "打印阅读材料时先在预览里检查缩放，装订前再核一遍页码。",
+      "date": "2026-11-16",
+      "tags": [
+        "打印方便"
+      ],
+      "useful": 14
+    },
+    {
+      "id": "bs-05",
+      "buildingId": "BS",
+      "floorId": "5F",
+      "place": "BS 5F 窗边自习区",
+      "author": "2025级学长",
+      "rating": 5,
+      "text": "上课时段比较安静，临窗桌面够宽。有人讨论时可以换到走廊另一头。",
+      "date": "2026-12-04",
+      "tags": [
+        "有安静自习位"
+      ],
+      "useful": 12
+    }
+  ]
+}
