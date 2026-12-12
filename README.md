@@ -2,6 +2,14 @@
 
 阶段五前端演示。首页包含办事工具和分视角动态流，资料库提供 Wiki、教师目录和防重发布。地图提供室外建筑白模与室内 SVG 平面示意。校园护照整合演示账号、成长记录和隐私偏好。我的动态可筛选和删除，帖子详情带滑出抽屉和固定互动栏。
 
+## 项目材料
+
+- [项目介绍 PDF](docs/project-intro.pdf)
+- [Gallery 封面 PNG · 1600 × 900](docs/brand/xipugw-gallery-cover-1600x900.png)
+- [方形 Logo PNG · 1024 × 1024](docs/brand/xipugw-logo-square-1024.png)
+
+## 本地运行
+
 ```sh
 npm ci
 npm run dev
